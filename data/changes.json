@@ -1,5 +1,41 @@
 [
  {
+  "checked_at": "2026-11-30T09:05:32Z",
+  "counts": {
+   "Healthy": 160,
+   "Stale": 28,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 115,
+  "api_errors": 0,
+  "changes": [
+   "zilliztech/claude-context: added to directory (devtools) \u2014 Healthy 98, 12,746\u2605",
+   "ahujasid/ableton-mcp: added to directory (other) \u2014 Healthy 97, 3,473\u2605",
+   "timescale/pg-aiguide: added to directory (databases) \u2014 Healthy 97, 1,890\u2605",
+   "regenrek/deepwiki-mcp: added to directory (search) \u2014 Healthy 96, 1,395\u2605",
+   "cyberkaida/reverse-engineering-assistant: added to directory (devtools) \u2014 Healthy 96, 984\u2605",
+   "artokun/comfyui-mcp: added to directory (ai) \u2014 Healthy 96, 968\u2605",
+   "CursorTouch/Android-MCP: added to directory (devtools) \u2014 Healthy 96, 940\u2605",
+   "vercel/next-devtools-mcp: added to directory (devtools) \u2014 Healthy 96, 835\u2605",
+   "a-bonus/google-docs-mcp: added to directory (productivity) \u2014 Healthy 96, 691\u2605",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "redis/mcp-redis: added to directory (databases) \u2014 Healthy 96, 644\u2605",
+   "GoogleCloudPlatform/cloud-run-mcp: added to directory (cloud) \u2014 Healthy 96, 641\u2605",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "makeplane/plane-mcp-server: added to directory (productivity) \u2014 Healthy 95, 376\u2605",
+   "postmanlabs/postman-mcp-server: added to directory (devtools) \u2014 Healthy 95, 335\u2605",
+   "Gentleman-Programming/engram: added to directory (ai) \u2014 Healthy 78, 8,355\u2605",
+   "cloudflare/mcp: added to directory (cloud) \u2014 Healthy 76, 1,209\u2605",
+   "sirkirby/unifi-mcp: added to directory (cloud) \u2014 Healthy 76, 1,150\u2605",
+   "hetpatel-11/Adobe_Premiere_Pro_MCP: added to directory (other) \u2014 Healthy 76, 967\u2605",
+   "jina-ai/MCP: added to directory (search) \u2014 Healthy 76, 923\u2605",
+   "puran-water/autocad-mcp: added to directory (other) \u2014 Healthy 76, 712\u2605",
+   "apollographql/apollo-mcp-server: added to directory (devtools) \u2014 Healthy 75, 323\u2605"
+  ]
+ },
+ {
   "checked_at": "2026-11-30T08:01:33Z",
   "counts": {
    "Healthy": 140,

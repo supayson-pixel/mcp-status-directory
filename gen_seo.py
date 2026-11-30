@@ -59,7 +59,11 @@ COMP=[("playwright-mcp-vs-chrome-devtools-mcp-vs-browser-tools-mcp",["microsoft/
 ("drawio-mcp-vs-drawio-mcp-server",["jgraph/drawio-mcp","lgazo/drawio-mcp-server"]),
 ("searxng-mcp-vs-duckduckgo-mcp",["ihor-sokoliuk/mcp-searxng","nickclyde/duckduckgo-mcp-server"]),
 ("obsidian-mcp-server-vs-mcp-obsidian",["cyanheads/obsidian-mcp-server","MarkusPfundstein/mcp-obsidian"]),
-("mcp-atlassian-vs-atlassian-mcp-server",["sooperset/mcp-atlassian","atlassian/atlassian-mcp-server"])]
+("mcp-atlassian-vs-atlassian-mcp-server",["sooperset/mcp-atlassian","atlassian/atlassian-mcp-server"]),
+("ghidra-mcp-servers-comparison",["LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant"]),
+("cloudflare-mcp-vs-mcp-server-cloudflare",["cloudflare/mcp","cloudflare/mcp-server-cloudflare"]),
+("mobile-mcp-vs-android-mcp",["mobile-next/mobile-mcp","CursorTouch/Android-MCP"]),
+("claude-context-vs-serena-vs-jcodemunch-mcp",["zilliztech/claude-context","oraios/serena","jgravelle/jcodemunch-mcp"])]
 BY={s["repo"]:s for s in srv}
 for cs,rs in COMP:
     ss=[BY[r] for r in rs]; assert len({s["category"] for s in ss})==1
@@ -81,13 +85,13 @@ ci+='<h1>MCP server comparisons</h1><ul>'+"".join(f'<li><a href="{p}">{n}</a> â€
 open("compare/index.html","w").write(ci+FOOT)
 # "Best MCP server for X" use-case page (tool -> tracked repos; ranking is by the same health score)
 BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","googleapis/mcp-toolbox","bytebase/dbhub"]),
-("PostgreSQL",["crystaldba/postgres-mcp","neondatabase/mcp-server-neon","supabase/mcp","googleapis/mcp-toolbox","bytebase/dbhub"]),
+("PostgreSQL",["crystaldba/postgres-mcp","timescale/pg-aiguide","neondatabase/mcp-server-neon","supabase/mcp","googleapis/mcp-toolbox","bytebase/dbhub"]),
 ("DuckDB and MotherDuck",["motherduckdb/mcp-server-motherduck"]),("Power BI",["microsoft/powerbi-modeling-mcp"]),
 ("Excel",["haris-musa/excel-mcp-server","sbroenne/mcp-server-excel"]),
 ("PDF and document conversion",["docling-project/docling-mcp","zcaceres/markdownify-mcp"]),
 ("Diagrams (draw.io, Excalidraw, charts)",["jgraph/drawio-mcp","lgazo/drawio-mcp-server","excalidraw/excalidraw-mcp","yctimlin/mcp_excalidraw","antvis/mcp-server-chart"]),
-("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg"]),
-("Code search and retrieval",["jgravelle/jcodemunch-mcp","oraios/serena","CodeGraphContext/CodeGraphContext","DeusData/codebase-memory-mcp","MinishLab/semble","vitali87/code-graph-rag"]),
+("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg"]),
+("Code search and retrieval",["jgravelle/jcodemunch-mcp","oraios/serena","CodeGraphContext/CodeGraphContext","DeusData/codebase-memory-mcp","MinishLab/semble","vitali87/code-graph-rag","zilliztech/claude-context"]),
 ("Code quality (SonarQube)",["SonarSource/sonarqube-mcp-server"]),("NixOS",["utensils/mcp-nixos"]),
 ("Unreal Engine",["chongdashu/unreal-mcp","ChiR24/Unreal_mcp"]),("Unity",["CoplayDev/unity-mcp","IvanMurzak/Unity-MCP"]),
 ("Robotics (ROS)",["robotmcp/ros-mcp-server"]),
@@ -95,18 +99,18 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Reddit",["karanb192/reddit-mcp-buddy"]),
 ("Stock trading and market data",["alpacahq/alpaca-mcp-server","atilaahmettaner/tradingview-mcp","financial-datasets/mcp-server"]),
 ("Stealth / anti-bot browsing",["vibheksoni/stealth-browser-mcp","brightdata/brightdata-mcp"]),
-("Task management",["Doist/todoist-mcp","atlassian/atlassian-mcp-server","sooperset/mcp-atlassian"]),
+("Task management",["Doist/todoist-mcp","makeplane/plane-mcp-server","atlassian/atlassian-mcp-server","sooperset/mcp-atlassian"]),
 ("Messaging (Slack, WhatsApp, Telegram, LINE)",["korotovsky/slack-mcp-server","lharries/whatsapp-mcp","chigwell/telegram-mcp","line/line-bot-mcp-server"]),
 ("Obsidian",["cyanheads/obsidian-mcp-server","MarkusPfundstein/mcp-obsidian","bitbonsai/mcpvault","coddingtonbear/obsidian-local-rest-api"]),
 ("YouTube (transcripts and channel management)",["jkawamoto/mcp-youtube-transcript","eat-pray-ai/yutu"]),
-("3D CAD (FreeCAD, KiCad)",["neka-nat/freecad-mcp","mixelpixx/KiCAD-MCP-Server"]),
+("CAD (FreeCAD, KiCad, AutoCAD)",["neka-nat/freecad-mcp","mixelpixx/KiCAD-MCP-Server","puran-water/autocad-mcp"]),
 ("Photoshop",["alisaitteke/photoshop-mcp"]),
 ("Maps and geocoding",["mapbox/mcp-server"]),
 ("Flight search",["punitarani/fli"]),
 ("SEC filings and financial data",["dgunning/edgartools","akfamily/aktools","financial-datasets/mcp-server"]),
-("Self-hosted infrastructure (Coolify, Proxmox, SSH)",["StuMason/coolify-mcp","RekklesNA/ProxmoxMCP-Plus","bvisible/mcp-ssh-manager","tufantunc/ssh-mcp"]),
+("Self-hosted infrastructure (Coolify, Proxmox, SSH, UniFi)",["StuMason/coolify-mcp","RekklesNA/ProxmoxMCP-Plus","bvisible/mcp-ssh-manager","tufantunc/ssh-mcp","sirkirby/unifi-mcp"]),
 ("Kubernetes",["Flux159/mcp-server-kubernetes","containers/kubernetes-mcp-server","skyhook-io/radar"]),
-("Mobile app automation (iOS, Android)",["mobile-next/mobile-mcp","callstack/agent-device","software-mansion/argent","joshuayoes/ios-simulator-mcp"]),
+("Mobile app automation (iOS, Android)",["mobile-next/mobile-mcp","callstack/agent-device","software-mansion/argent","joshuayoes/ios-simulator-mcp","CursorTouch/Android-MCP"]),
 ("Smart home",["homeassistant-ai/ha-mcp","mihai-dinculescu/tapo"]),
 ("Jira and Confluence",["sooperset/mcp-atlassian","atlassian/atlassian-mcp-server"]),
 ("Figma",["GLips/Figma-Context-MCP","southleft/figma-console-mcp","grab/cursor-talk-to-figma-mcp"]),
@@ -114,11 +118,24 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("SEO and Google Search Console",["AminForou/mcp-gsc","googleanalytics/google-analytics-mcp"]),
 ("Godot game engine",["hi-godot/godot-ai","Coding-Solo/godot-mcp"]),
 ("macOS apps (Messages, Contacts, Reminders, screenshots)",["mattt/iMCP","supermemoryai/apple-mcp","openclaw/Peekaboo"]),
-("Web scraping and crawling for LLMs",["firecrawl/firecrawl-mcp-server","apify/apify-mcp-server","0xMassi/webclaw","fastcrw/crw","coleam00/mcp-crawl4ai-rag"]),
+("Web scraping and crawling for LLMs",["firecrawl/firecrawl-mcp-server","apify/apify-mcp-server","0xMassi/webclaw","fastcrw/crw","coleam00/mcp-crawl4ai-rag","jina-ai/MCP"]),
 ("AWS and Azure",["awslabs/mcp","aws/agent-toolkit-for-aws","microsoft/mcp"]),
 ("NotebookLM",["PleasePrompto/notebooklm-mcp","jacob-bd/gemini-notebook-mcp-cli"]),
 ("Human-in-the-loop feedback",["Minidoracat/mcp-feedback-enhanced","noopstudios/interactive-feedback-mcp"]),
-("Legal research (Korean law)",["chrisryugj/korean-law-mcp"])]
+("Legal research (Korean law)",["chrisryugj/korean-law-mcp"]),
+("Redis",["redis/mcp-redis"]),
+("Cloudflare",["cloudflare/mcp","cloudflare/mcp-server-cloudflare"]),
+("Google Cloud Run deployment",["GoogleCloudPlatform/cloud-run-mcp"]),
+("Next.js",["vercel/next-devtools-mcp"]),
+("API testing (Postman)",["postmanlabs/postman-mcp-server"]),
+("GraphQL APIs",["apollographql/apollo-mcp-server"]),
+("Music production (Ableton Live)",["ahujasid/ableton-mcp"]),
+("Video editing (Premiere Pro, DaVinci Resolve)",["hetpatel-11/Adobe_Premiere_Pro_MCP","samuelgursky/davinci-resolve-mcp"]),
+("ComfyUI image generation",["artokun/comfyui-mcp"]),
+("Google Docs and Sheets",["a-bonus/google-docs-mcp","taylorwilsdon/google_workspace_mcp"]),
+("Persistent memory for coding agents",["Gentleman-Programming/engram","doobidoo/mcp-memory-service","DeusData/codebase-memory-mcp"]),
+("Library and repo documentation lookup (DeepWiki, Context7)",["upstash/context7","regenrek/deepwiki-mcp"]),
+("Project management (Plane)",["makeplane/plane-mcp-server"])]
 bq=[];bh=""; bl=""
 for tool,rs in BEST:
     ss=sorted([BY[r] for r in rs if r in BY],key=lambda s:(s["label"] in ("Archived","Broken"),-s["score"],-s["stars"]))
