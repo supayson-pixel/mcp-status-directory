@@ -1,5 +1,22 @@
 [
  {
+  "checked_at": "2026-12-02T07:58:43Z",
+  "counts": {
+   "Healthy": 161,
+   "Stale": 27,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 115,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp"
+  ]
+ },
+ {
   "checked_at": "2026-12-01T07:56:00Z",
   "counts": {
    "Healthy": 161,
