@@ -1,5 +1,42 @@
 [
  {
+  "checked_at": "2026-12-07T09:08:38Z",
+  "counts": {
+   "Healthy": 179,
+   "Stale": 29,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 128,
+  "api_errors": 7,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "basicmachines-co/basic-memory: added to directory (ai) \u2014 Healthy 97, 4,868\u2605",
+   "vmoranv/jshookmcp: added to directory (devtools) \u2014 Healthy 97, 2,144\u2605",
+   "ClickHouse/mcp-clickhouse: added to directory (databases) \u2014 Healthy 96, 921\u2605",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "resend/resend-mcp: added to directory (productivity) \u2014 Healthy 96, 589\u2605",
+   "kagisearch/kagimcp: added to directory (search) \u2014 Healthy 96, 582\u2605",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "r-huijts/strava-mcp: added to directory (other) \u2014 Healthy 95, 511\u2605",
+   "shinpr/mcp-local-rag: added to directory (ai) \u2014 Healthy 95, 440\u2605",
+   "zhongweili/nanobanana-mcp-server: added to directory (ai) \u2014 Healthy 95, 411\u2605",
+   "tinyfish-io/agentql-mcp: added to directory (browser) \u2014 Healthy 95, 185\u2605",
+   "auth0/auth0-mcp-server: added to directory (cloud) \u2014 Healthy 94, 125\u2605",
+   "pinecone-io/pinecone-mcp: added to directory (databases) \u2014 Healthy 94, 72\u2605",
+   "openags/paper-search-mcp: added to directory (search) \u2014 Healthy 87, 3,274\u2605",
+   "docker/mcp-gateway: added to directory (devtools) \u2014 Healthy 76, 1,664\u2605",
+   "getsentry/toolkit: added to directory (devtools) \u2014 Healthy 76, 990\u2605",
+   "elastic/mcp-server-elasticsearch: added to directory (databases) \u2014 Healthy 76, 741\u2605",
+   "jfarcand/mirroir-mcp: added to directory (devtools) \u2014 Healthy 75, 477\u2605",
+   "hypothesi/mcp-server-tauri: added to directory (devtools) \u2014 Healthy 75, 343\u2605",
+   "neo4j/mcp: added to directory (databases) \u2014 Healthy 75, 310\u2605",
+   "chroma-core/chroma-mcp: added to directory (databases) \u2014 Stale 71, 605\u2605",
+   "Joooook/12306-mcp: added to directory (other) \u2014 Stale 57, 2,526\u2605"
+  ]
+ },
+ {
   "checked_at": "2026-12-07T07:57:53Z",
   "counts": {
    "Healthy": 161,
