@@ -1,4 +1,4 @@
-# MCP Status — full data (checked 2026-12-08T08:18:25Z)
+# MCP Status — full data (checked 2026-12-08T08:18:58Z)
 
 Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not archived 20 + push(<=30d 25, <=90d 15, <=365d 5) + verified package 20 + round(10*log10(stars)/5). Healthy >=75, Stale 40-74, Broken <40, Archived if GitHub-archived.
 
@@ -207,7 +207,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - https://mcp-status-directory.netlify.app/server/6551team-opennews-mcp.html — 6551Team/opennews-mcp MCP server: 6551Team/opennews-mcp MCP server: health 67/100 (Stale), 2,451 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/mukul975-cve-mcp-server.html — mukul975/cve-mcp-server MCP server: mukul975/cve-mcp-server MCP server: health 67/100 (Stale), 1,809 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/intuit-quickbooks-online-mcp-server.html — intuit/quickbooks-online-mcp-server MCP server: intuit/quickbooks-online-mcp-server MCP server: health 65/100 (Stale), 465 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
-- https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html — 0x4m4/hexstrike-ai MCP server: 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,274 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
+- https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html — 0x4m4/hexstrike-ai MCP server: 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,275 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/hangwin-mcp-chrome.html — hangwin/mcp-chrome MCP server: hangwin/mcp-chrome MCP server: health 58/100 (Stale), 12,577 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/idosal-git-mcp.html — idosal/git-mcp MCP server: idosal/git-mcp MCP server: health 58/100 (Stale), 8,544 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/grab-cursor-talk-to-figma-mcp.html — grab/cursor-talk-to-figma-mcp MCP server: grab/cursor-talk-to-figma-mcp MCP server: health 58/100 (Stale), 7,149 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
@@ -2163,7 +2163,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - GitHub: https://github.com/0x4m4/hexstrike-ai
 - Category: other
 - Health: 58/100 (Stale), rank #190
-- Stars: 14274
+- Stars: 14275
 - Archived: no
 - Last push: 90-365d
 - Package: unchecked

@@ -2,7 +2,7 @@
 
 > MCP Status (https://mcp-status-directory.netlify.app) is a health-ranked directory of Model Context Protocol (MCP) servers. Every listing carries a dated, evidence-based health score (0-100) from public signals: GitHub repo exists, archived flag, last push recency, whether the npm/PyPI package resolves, and stars. Archived and stale servers are flagged explicitly.
 
-Last full check: 2026-12-08T08:18:25Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
+Last full check: 2026-12-08T08:18:58Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
 
 ## Key pages
 - [Ranked list of all servers](https://mcp-status-directory.netlify.app/)
@@ -363,7 +363,7 @@ Last full check: 2026-12-08T08:18:25Z. 213 servers: 179 Healthy, 29 Stale, 5 Arc
 - [6551Team/opennews-mcp MCP server](https://mcp-status-directory.netlify.app/server/6551team-opennews-mcp.html): 6551Team/opennews-mcp MCP server: health 67/100 (Stale), 2,451 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
 - [mukul975/cve-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/mukul975-cve-mcp-server.html): mukul975/cve-mcp-server MCP server: health 67/100 (Stale), 1,809 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
 - [intuit/quickbooks-online-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/intuit-quickbooks-online-mcp-server.html): intuit/quickbooks-online-mcp-server MCP server: health 65/100 (Stale), 465 GitHub stars, last push 30–90d, not archived. Checked 2026-12-08.
-- [0x4m4/hexstrike-ai MCP server](https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html): 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,274 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
+- [0x4m4/hexstrike-ai MCP server](https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html): 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,275 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - [hangwin/mcp-chrome MCP server](https://mcp-status-directory.netlify.app/server/hangwin-mcp-chrome.html): hangwin/mcp-chrome MCP server: health 58/100 (Stale), 12,577 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - [idosal/git-mcp MCP server](https://mcp-status-directory.netlify.app/server/idosal-git-mcp.html): idosal/git-mcp MCP server: health 58/100 (Stale), 8,544 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
 - [grab/cursor-talk-to-figma-mcp MCP server](https://mcp-status-directory.netlify.app/server/grab-cursor-talk-to-figma-mcp.html): grab/cursor-talk-to-figma-mcp MCP server: health 58/100 (Stale), 7,149 GitHub stars, last push 90–365d, not archived. Checked 2026-12-08.
