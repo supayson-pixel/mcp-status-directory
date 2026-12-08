@@ -2,7 +2,7 @@
 
 > MCP Status (https://mcp-status-directory.netlify.app) is a health-ranked directory of Model Context Protocol (MCP) servers. Every listing carries a dated, evidence-based health score (0-100) from public signals: GitHub repo exists, archived flag, last push recency, whether the npm/PyPI package resolves, and stars. Archived and stale servers are flagged explicitly.
 
-Last full check: 2026-12-08T08:15:43Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
+Last full check: 2026-12-08T08:14:34Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
 
 ## Key pages
 - [Ranked list of all servers](https://mcp-status-directory.netlify.app/)
@@ -174,7 +174,7 @@ Last full check: 2026-12-08T08:15:43Z. 213 servers: 179 Healthy, 29 Stale, 5 Arc
 - [agentql-mcp vs firecrawl-mcp-server vs apify-mcp-server comparison](https://mcp-status-directory.netlify.app/compare/agentql-mcp-vs-firecrawl-mcp-vs-apify-mcp.html): apify/apify-mcp-server has the highest health score (99/100) as of 2026-12-08.
 
 ## Server pages
-- [ChromeDevTools/chrome-devtools-mcp MCP server](https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html): ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 61,914 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
+- [ChromeDevTools/chrome-devtools-mcp MCP server](https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html): ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 61,913 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [microsoft/playwright-mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-playwright-mcp.html): microsoft/playwright-mcp MCP server: health 99/100 (Healthy), 40,728 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [ahujasid/mcp-for-blender MCP server](https://mcp-status-directory.netlify.app/server/ahujasid-mcp-for-blender.html): ahujasid/mcp-for-blender MCP server: health 99/100 (Healthy), 37,824 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [oraios/serena MCP server](https://mcp-status-directory.netlify.app/server/oraios-serena.html): oraios/serena MCP server: health 99/100 (Healthy), 32,047 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.

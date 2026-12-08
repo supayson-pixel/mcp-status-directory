@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T08:15:43Z",
+ "checked_at": "2026-12-08T08:14:34Z",
  "site": "https://mcp-status-directory.netlify.app",
  "scoring": "repo 25 + not archived 20 + push(<=30d 25,<=90d 15,<=365d 5) + verified package 20 + round(10*log10(stars)/5)",
  "push_note": "push bucket from the GitHub API pushed_at timestamp at check time",
@@ -8,7 +8,7 @@
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "category": "browser",
    "exists": true,
-   "stars": 61914,
+   "stars": 61913,
    "archived": false,
    "pushed_at": "2026-12-07T16:16:41Z",
    "push": "<=30d",
