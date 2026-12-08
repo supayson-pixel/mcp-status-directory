@@ -134,6 +134,24 @@ if daily_today and not dirty and ahead:
         sys.exit(0)
     ahead = False
 
+# Already checked today: never re-run refresh.py, even if the working tree is dirty
+# (for example an uncommitted orchestrator edit). A live mismatch only needs a redeploy.
+if data_checked_today:
+    result["commit"] = head_hash
+    result["checked_at"] = checked
+    result["counts"] = counts_of(data["servers"])
+    result["servers"] = len(data["servers"])
+    result["packages"] = sum(1 for s in data["servers"] if s.get("package"))
+    result["liveHttp"] = live_code
+    if live_code == 200 and live_matches:
+        result["action"] = "skip_already_done"
+        result["deployNeeded"] = False
+    else:
+        result["action"] = "redeploy_only"
+        result["deployNeeded"] = True
+    print("RESULT_JSON:" + json.dumps(result))
+    sys.exit(0)
+
 if daily_today and not dirty and live_code == 200 and live_matches:
     result["action"] = "skip_already_done"
     result["commit"] = head_hash
