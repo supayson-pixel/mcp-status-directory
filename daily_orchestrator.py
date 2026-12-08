@@ -117,7 +117,10 @@ checked = data.get("checked_at", "")
 live_code, live_stamp = live_check_stamp()
 data_stamp = checked[:16].replace("T", " ") if checked else ""
 live_matches = bool(live_stamp and data_stamp and live_stamp.startswith(data_stamp))
-daily_today = head_subj.startswith(f"Daily health check {today}")
+# A later commit (orchestrator, revert, weekly note) can sit on top of today's daily check.
+# Treat the day as already checked when the data timestamp itself is today.
+data_checked_today = str(checked).startswith(today)
+daily_today = data_checked_today or head_subj.startswith(f"Daily health check {today}")
 
 branch_line = sb.splitlines()[0] if sb else ""
 ahead = "ahead" in branch_line
