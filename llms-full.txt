@@ -1,4 +1,4 @@
-# MCP Status — full data (checked 2026-12-08T08:14:34Z)
+# MCP Status — full data (checked 2026-12-08T08:15:43Z)
 
 Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not archived 20 + push(<=30d 25, <=90d 15, <=365d 5) + verified package 20 + round(10*log10(stars)/5). Healthy >=75, Stale 40-74, Broken <40, Archived if GitHub-archived.
 
@@ -18,7 +18,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - https://mcp-status-directory.netlify.app/category/productivity.html — Productivity MCP servers: Best productivity MCP servers: Notion, Obsidian, Jira/Confluence, Microsoft 365, n8n, Slack, Telegram, Todoist, Plane, Google Docs, Search Console
 - https://mcp-status-directory.netlify.app/category/ai.html — AI & memory MCP servers: AI, memory & multi-model MCP servers (coding-agent memory, ComfyUI, Gemini)
 - https://mcp-status-directory.netlify.app/category/other.html — Other MCP servers: Other MCP servers: Ableton Live, Premiere Pro, AutoCAD, Blender, FreeCAD, Photoshop, Unity, Godot, Unreal, Excalidraw, macOS screenshots, Mapbox maps, flights, SEC/market data, smart home & ROS
-- https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html — ChromeDevTools/chrome-devtools-mcp MCP server: ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 61,913 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
+- https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html — ChromeDevTools/chrome-devtools-mcp MCP server: ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 61,914 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/microsoft-playwright-mcp.html — microsoft/playwright-mcp MCP server: microsoft/playwright-mcp MCP server: health 99/100 (Healthy), 40,728 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/ahujasid-mcp-for-blender.html — ahujasid/mcp-for-blender MCP server: ahujasid/mcp-for-blender MCP server: health 99/100 (Healthy), 37,824 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/oraios-serena.html — oraios/serena MCP server: oraios/serena MCP server: health 99/100 (Healthy), 32,047 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
@@ -265,7 +265,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - GitHub: https://github.com/ChromeDevTools/chrome-devtools-mcp
 - Category: browser
 - Health: 100/100 (Healthy), rank #1
-- Stars: 61913
+- Stars: 61914
 - Archived: no
 - Last push: <=30d
 - Package: npm:chrome-devtools-mcp@1.15.0
