@@ -1,4 +1,4 @@
-# MCP Status — full data (checked 2026-12-08T08:18:58Z)
+# MCP Status — full data (checked 2026-12-08T08:19:31Z)
 
 Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not archived 20 + push(<=30d 25, <=90d 15, <=365d 5) + verified package 20 + round(10*log10(stars)/5). Healthy >=75, Stale 40-74, Broken <40, Archived if GitHub-archived.
 
@@ -55,7 +55,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - https://mcp-status-directory.netlify.app/server/googleanalytics-google-analytics-mcp.html — googleanalytics/google-analytics-mcp MCP server: googleanalytics/google-analytics-mcp MCP server: health 97/100 (Healthy), 3,945 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/minidoracat-mcp-feedback-enhanced.html — Minidoracat/mcp-feedback-enhanced MCP server: Minidoracat/mcp-feedback-enhanced MCP server: health 97/100 (Healthy), 3,745 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/taylorwilsdon-google_workspace_mcp.html — taylorwilsdon/google_workspace_mcp MCP server: taylorwilsdon/google_workspace_mcp MCP server: health 97/100 (Healthy), 3,643 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
-- https://mcp-status-directory.netlify.app/server/neka-nat-freecad-mcp.html — neka-nat/freecad-mcp MCP server: neka-nat/freecad-mcp MCP server: health 97/100 (Healthy), 3,640 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
+- https://mcp-status-directory.netlify.app/server/neka-nat-freecad-mcp.html — neka-nat/freecad-mcp MCP server: neka-nat/freecad-mcp MCP server: health 97/100 (Healthy), 3,641 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/southleft-figma-console-mcp.html — southleft/figma-console-mcp MCP server: southleft/figma-console-mcp MCP server: health 97/100 (Healthy), 3,557 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/punitarani-fli.html — punitarani/fli MCP server: punitarani/fli MCP server: health 97/100 (Healthy), 3,552 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - https://mcp-status-directory.netlify.app/server/crystaldba-postgres-mcp.html — crystaldba/postgres-mcp MCP server: crystaldba/postgres-mcp MCP server: health 97/100 (Healthy), 3,527 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
@@ -640,7 +640,7 @@ Source: https://mcp-status-directory.netlify.app. Score = repo exists 25 + not a
 - GitHub: https://github.com/neka-nat/freecad-mcp
 - Category: other
 - Health: 97/100 (Healthy), rank #38
-- Stars: 3640
+- Stars: 3641
 - Archived: no
 - Last push: <=30d
 - Package: pypi:freecad-mcp@0.1.33

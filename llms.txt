@@ -2,7 +2,7 @@
 
 > MCP Status (https://mcp-status-directory.netlify.app) is a health-ranked directory of Model Context Protocol (MCP) servers. Every listing carries a dated, evidence-based health score (0-100) from public signals: GitHub repo exists, archived flag, last push recency, whether the npm/PyPI package resolves, and stars. Archived and stale servers are flagged explicitly.
 
-Last full check: 2026-12-08T08:18:58Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
+Last full check: 2026-12-08T08:19:31Z. 213 servers: 179 Healthy, 29 Stale, 5 Archived.
 
 ## Key pages
 - [Ranked list of all servers](https://mcp-status-directory.netlify.app/)
@@ -211,7 +211,7 @@ Last full check: 2026-12-08T08:18:58Z. 213 servers: 179 Healthy, 29 Stale, 5 Arc
 - [googleanalytics/google-analytics-mcp MCP server](https://mcp-status-directory.netlify.app/server/googleanalytics-google-analytics-mcp.html): googleanalytics/google-analytics-mcp MCP server: health 97/100 (Healthy), 3,945 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [Minidoracat/mcp-feedback-enhanced MCP server](https://mcp-status-directory.netlify.app/server/minidoracat-mcp-feedback-enhanced.html): Minidoracat/mcp-feedback-enhanced MCP server: health 97/100 (Healthy), 3,745 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [taylorwilsdon/google_workspace_mcp MCP server](https://mcp-status-directory.netlify.app/server/taylorwilsdon-google_workspace_mcp.html): taylorwilsdon/google_workspace_mcp MCP server: health 97/100 (Healthy), 3,643 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
-- [neka-nat/freecad-mcp MCP server](https://mcp-status-directory.netlify.app/server/neka-nat-freecad-mcp.html): neka-nat/freecad-mcp MCP server: health 97/100 (Healthy), 3,640 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
+- [neka-nat/freecad-mcp MCP server](https://mcp-status-directory.netlify.app/server/neka-nat-freecad-mcp.html): neka-nat/freecad-mcp MCP server: health 97/100 (Healthy), 3,641 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [southleft/figma-console-mcp MCP server](https://mcp-status-directory.netlify.app/server/southleft-figma-console-mcp.html): southleft/figma-console-mcp MCP server: health 97/100 (Healthy), 3,557 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [punitarani/fli MCP server](https://mcp-status-directory.netlify.app/server/punitarani-fli.html): punitarani/fli MCP server: health 97/100 (Healthy), 3,552 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.
 - [crystaldba/postgres-mcp MCP server](https://mcp-status-directory.netlify.app/server/crystaldba-postgres-mcp.html): crystaldba/postgres-mcp MCP server: health 97/100 (Healthy), 3,527 GitHub stars, last push ≤30d, not archived. Checked 2026-12-08.

@@ -1,5 +1,22 @@
 [
  {
+  "checked_at": "2026-12-08T08:19:31Z",
+  "counts": {
+   "Healthy": 179,
+   "Stale": 29,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 128,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp"
+  ]
+ },
+ {
   "checked_at": "2026-12-08T08:18:58Z",
   "counts": {
    "Healthy": 179,
@@ -1043,19 +1060,5 @@
   "packages_verified": 36,
   "api_errors": 0,
   "changes": []
- },
- {
-  "checked_at": "2026-10-17T08:00:48Z",
-  "counts": {
-   "Healthy": 45,
-   "Stale": 23,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 36,
-  "api_errors": 0,
-  "changes": [
-   "AgentDeskAI/browser-tools-mcp: Stale \u2192 Healthy (68 \u2192 78)"
-  ]
  }
 ]

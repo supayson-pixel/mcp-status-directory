@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-08T08:18:58Z",
+ "checked_at": "2026-12-08T08:19:31Z",
  "site": "https://mcp-status-directory.netlify.app",
  "scoring": "repo 25 + not archived 20 + push(<=30d 25,<=90d 15,<=365d 5) + verified package 20 + round(10*log10(stars)/5)",
  "push_note": "push bucket from the GitHub API pushed_at timestamp at check time",
@@ -547,7 +547,7 @@
    "category": "other",
    "added": "2026-11-16",
    "exists": true,
-   "stars": 3640,
+   "stars": 3641,
    "archived": false,
    "pushed_at": "2026-11-29T15:53:59Z",
    "push": "<=30d",
