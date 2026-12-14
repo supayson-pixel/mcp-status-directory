@@ -66,7 +66,10 @@ COMP=[("playwright-mcp-vs-chrome-devtools-mcp-vs-browser-tools-mcp",["microsoft/
 ("claude-context-vs-serena-vs-jcodemunch-mcp",["zilliztech/claude-context","oraios/serena","jgravelle/jcodemunch-mcp"]),
 ("pinecone-mcp-vs-chroma-mcp-vs-qdrant-mcp",["pinecone-io/pinecone-mcp","chroma-core/chroma-mcp","qdrant/mcp-server-qdrant"]),
 ("basic-memory-vs-mcp-memory-service-vs-engram",["basicmachines-co/basic-memory","doobidoo/mcp-memory-service","Gentleman-Programming/engram"]),
-("agentql-mcp-vs-firecrawl-mcp-vs-apify-mcp",["tinyfish-io/agentql-mcp","firecrawl/firecrawl-mcp-server","apify/apify-mcp-server"])]
+("agentql-mcp-vs-firecrawl-mcp-vs-apify-mcp",["tinyfish-io/agentql-mcp","firecrawl/firecrawl-mcp-server","apify/apify-mcp-server"]),
+("godot-mcp-servers-comparison",["hi-godot/godot-ai","Coding-Solo/godot-mcp","tugcantopaloglu/godot-mcp"]),
+("youtube-transcript-mcp-comparison",["jkawamoto/mcp-youtube-transcript","kimtaeyoon83/mcp-server-youtube-transcript"]),
+("azure-devops-mcp-vs-mcp-server-azure-devops",["microsoft/azure-devops-mcp","Tiberriver256/mcp-server-azure-devops"])]
 BY={s["repo"]:s for s in srv}
 for cs,rs in COMP:
     ss=[BY[r] for r in rs]; assert len({s["category"] for s in ss})==1
@@ -93,7 +96,7 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Excel",["haris-musa/excel-mcp-server","sbroenne/mcp-server-excel"]),
 ("PDF and document conversion",["docling-project/docling-mcp","zcaceres/markdownify-mcp"]),
 ("Diagrams (draw.io, Excalidraw, charts)",["jgraph/drawio-mcp","lgazo/drawio-mcp-server","excalidraw/excalidraw-mcp","yctimlin/mcp_excalidraw","antvis/mcp-server-chart"]),
-("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg","vmoranv/jshookmcp"]),
+("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg","vmoranv/jshookmcp","radareorg/radare2-mcp"]),
 ("Code search and retrieval",["jgravelle/jcodemunch-mcp","oraios/serena","CodeGraphContext/CodeGraphContext","DeusData/codebase-memory-mcp","MinishLab/semble","vitali87/code-graph-rag","zilliztech/claude-context"]),
 ("Code quality (SonarQube)",["SonarSource/sonarqube-mcp-server"]),("NixOS",["utensils/mcp-nixos"]),
 ("Unreal Engine",["chongdashu/unreal-mcp","ChiR24/Unreal_mcp"]),("Unity",["CoplayDev/unity-mcp","IvanMurzak/Unity-MCP"]),
@@ -102,10 +105,10 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Reddit",["karanb192/reddit-mcp-buddy"]),
 ("Stock trading and market data",["alpacahq/alpaca-mcp-server","atilaahmettaner/tradingview-mcp","financial-datasets/mcp-server"]),
 ("Stealth / anti-bot browsing",["vibheksoni/stealth-browser-mcp","brightdata/brightdata-mcp"]),
-("Task management",["Doist/todoist-mcp","makeplane/plane-mcp-server","atlassian/atlassian-mcp-server","sooperset/mcp-atlassian"]),
+("Task management",["Doist/todoist-mcp","makeplane/plane-mcp-server","atlassian/atlassian-mcp-server","sooperset/mcp-atlassian","mondaycom/mcp"]),
 ("Messaging (Slack, WhatsApp, Telegram, LINE)",["korotovsky/slack-mcp-server","lharries/whatsapp-mcp","chigwell/telegram-mcp","line/line-bot-mcp-server"]),
 ("Obsidian",["cyanheads/obsidian-mcp-server","MarkusPfundstein/mcp-obsidian","bitbonsai/mcpvault","coddingtonbear/obsidian-local-rest-api"]),
-("YouTube (transcripts and channel management)",["jkawamoto/mcp-youtube-transcript","eat-pray-ai/yutu"]),
+("YouTube (transcripts and channel management)",["jkawamoto/mcp-youtube-transcript","kimtaeyoon83/mcp-server-youtube-transcript","eat-pray-ai/yutu"]),
 ("CAD (FreeCAD, KiCad, AutoCAD)",["neka-nat/freecad-mcp","mixelpixx/KiCAD-MCP-Server","puran-water/autocad-mcp"]),
 ("Photoshop",["alisaitteke/photoshop-mcp"]),
 ("Maps and geocoding",["mapbox/mcp-server"]),
@@ -119,7 +122,7 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Figma",["GLips/Figma-Context-MCP","southleft/figma-console-mcp","grab/cursor-talk-to-figma-mcp"]),
 ("Telegram",["chigwell/telegram-mcp"]),
 ("SEO and Google Search Console",["AminForou/mcp-gsc","googleanalytics/google-analytics-mcp"]),
-("Godot game engine",["hi-godot/godot-ai","Coding-Solo/godot-mcp"]),
+("Godot game engine",["hi-godot/godot-ai","Coding-Solo/godot-mcp","tugcantopaloglu/godot-mcp"]),
 ("macOS apps (Messages, Contacts, Reminders, screenshots)",["mattt/iMCP","supermemoryai/apple-mcp","openclaw/Peekaboo"]),
 ("Web scraping and crawling for LLMs",["firecrawl/firecrawl-mcp-server","apify/apify-mcp-server","0xMassi/webclaw","fastcrw/crw","coleam00/mcp-crawl4ai-rag","jina-ai/MCP"]),
 ("AWS and Azure",["awslabs/mcp","aws/agent-toolkit-for-aws","microsoft/mcp"]),
@@ -136,8 +139,8 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Video editing (Premiere Pro, DaVinci Resolve)",["hetpatel-11/Adobe_Premiere_Pro_MCP","samuelgursky/davinci-resolve-mcp"]),
 ("ComfyUI image generation",["artokun/comfyui-mcp"]),
 ("Google Docs and Sheets",["a-bonus/google-docs-mcp","taylorwilsdon/google_workspace_mcp"]),
-("Persistent memory for coding agents",["Gentleman-Programming/engram","doobidoo/mcp-memory-service","DeusData/codebase-memory-mcp","basicmachines-co/basic-memory"]),
-("Library and repo documentation lookup (DeepWiki, Context7)",["upstash/context7","regenrek/deepwiki-mcp"]),
+("Persistent memory for coding agents",["Gentleman-Programming/engram","doobidoo/mcp-memory-service","DeusData/codebase-memory-mcp","basicmachines-co/basic-memory","supermemoryai/supermemory-mcp"]),
+("Library and repo documentation lookup (DeepWiki, Context7)",["upstash/context7","regenrek/deepwiki-mcp","ref-tools/ref-tools-mcp"]),
 ("Project management (Plane)",["makeplane/plane-mcp-server"]),
 ("Vector databases (Pinecone, Chroma, Qdrant)",["pinecone-io/pinecone-mcp","chroma-core/chroma-mcp","qdrant/mcp-server-qdrant"]),
 ("Graph databases (Neo4j)",["neo4j/mcp"]),
@@ -148,11 +151,26 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Local RAG over your own documents",["shinpr/mcp-local-rag","coleam00/mcp-crawl4ai-rag"]),
 ("AI image generation (Gemini Nano Banana, ComfyUI)",["zhongweili/nanobanana-mcp-server","artokun/comfyui-mcp"]),
 ("Structured web data extraction (AgentQL, Firecrawl, Apify)",["tinyfish-io/agentql-mcp","firecrawl/firecrawl-mcp-server","apify/apify-mcp-server"]),
-("Fitness and Strava",["r-huijts/strava-mcp"]),
+("Fitness and Strava",["r-huijts/strava-mcp","Taxuspt/garmin_mcp"]),
 ("Tauri desktop app development",["hypothesi/mcp-server-tauri"]),
 ("Authentication and identity (Auth0)",["auth0/auth0-mcp-server"]),
 ("MCP gateway for Docker containers",["docker/mcp-gateway"]),
-("China rail tickets (12306)",["Joooook/12306-mcp"])]
+("China rail tickets (12306)",["Joooook/12306-mcp"]),
+("Hugging Face Hub (models, datasets, Spaces)",["huggingface/hf-mcp-server"]),
+("Password manager (Bitwarden)",["bitwarden/mcp-server"]),
+("Business intelligence dashboards (Tableau, Power BI)",["tableau/tableau-mcp","microsoft/powerbi-modeling-mcp"]),
+("Garmin Connect fitness data",["Taxuspt/garmin_mcp","r-huijts/strava-mcp"]),
+("Travel search (Airbnb, flights)",["openbnb-org/mcp-server-airbnb","punitarani/fli"]),
+("Spotify",["marcelmarais/spotify-mcp-server"]),
+("Airtable",["domdomegg/airtable-mcp-server"]),
+("monday.com",["mondaycom/mcp"]),
+("Azure DevOps",["microsoft/azure-devops-mcp","Tiberriver256/mcp-server-azure-devops"]),
+("OLAP analytics databases (Apache Doris, ClickHouse)",["apache/doris-mcp-server","ClickHouse/mcp-clickhouse"]),
+("Multi-engine web search (Tavily, Brave, Kagi, Perplexity in one server)",["spences10/mcp-omnisearch","tavily-ai/tavily-mcp","brave/brave-search-mcp-server","kagisearch/kagimcp"]),
+("Anytype",["anyproto/anytype-mcp"]),
+("Image editing (GIMP, Photoshop)",["gimp-mcp/gimp-mcp","alisaitteke/photoshop-mcp"]),
+("3D modeling (Blender, Rhino)",["ahujasid/mcp-for-blender","jingcheng-chen/rhinomcp"]),
+("ERP (Odoo)",["ivnvxd/mcp-server-odoo"])]
 bq=[];bh=""; bl=""
 for tool,rs in BEST:
     ss=sorted([BY[r] for r in rs if r in BY],key=lambda s:(s["label"] in ("Archived","Broken"),-s["score"],-s["stars"]))

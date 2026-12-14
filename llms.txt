@@ -2,7 +2,7 @@
 
 > MCP Status (https://mcp-status-directory.netlify.app) is a health-ranked directory of Model Context Protocol (MCP) servers. Every listing carries a dated, evidence-based health score (0-100) from public signals: GitHub repo exists, archived flag, last push recency, whether the npm/PyPI package resolves, and stars. Archived and stale servers are flagged explicitly.
 
-Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Archived.
+Last full check: 2026-12-14T08:58:21Z. 233 servers: 200 Healthy, 28 Stale, 5 Archived.
 
 ## Key pages
 - [Ranked list of all servers](https://mcp-status-directory.netlify.app/)
@@ -15,7 +15,7 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - Dev tools & git: oraios/serena (99), GLips/Figma-Context-MCP (98), mrexodia/ida-pro-mcp (98)
 - Databases: crystaldba/postgres-mcp (97), timescale/pg-aiguide (97), ClickHouse/mcp-clickhouse (96)
 - Files & office: wonderwhy-er/DesktopCommanderMCP (98), haris-musa/excel-mcp-server (97), zcaceres/markdownify-mcp (97)
-- Search: KnockOutEZ/wigolo (97), exa-labs/exa-mcp-server (97), blazickjp/arxiv-mcp-server (97)
+- Search: KnockOutEZ/wigolo (98), exa-labs/exa-mcp-server (97), blazickjp/arxiv-mcp-server (97)
 - Cloud & infra: Flux159/mcp-server-kubernetes (96), RekklesNA/ProxmoxMCP-Plus (96), GoogleCloudPlatform/cloud-run-mcp (96)
 - Productivity: czlonkowski/n8n-mcp (99), 54yyyu/zotero-mcp (98), sooperset/mcp-atlassian (98)
 - AI & memory: BeehiveInnovations/pal-mcp-server (98), jacob-bd/gemini-notebook-mcp-cli (98), basicmachines-co/basic-memory (97)
@@ -23,17 +23,37 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 
 ## Category pages
 - [Browser & scraping](https://mcp-status-directory.netlify.app/category/browser.html): 16 servers
-- [Dev tools & git](https://mcp-status-directory.netlify.app/category/devtools.html): 50 servers
-- [Databases](https://mcp-status-directory.netlify.app/category/databases.html): 20 servers
+- [Dev tools & git](https://mcp-status-directory.netlify.app/category/devtools.html): 53 servers
+- [Databases](https://mcp-status-directory.netlify.app/category/databases.html): 22 servers
 - [Files & office](https://mcp-status-directory.netlify.app/category/files.html): 7 servers
-- [Search](https://mcp-status-directory.netlify.app/category/search.html): 17 servers
+- [Search](https://mcp-status-directory.netlify.app/category/search.html): 18 servers
 - [Cloud & infra](https://mcp-status-directory.netlify.app/category/cloud.html): 19 servers
-- [Productivity](https://mcp-status-directory.netlify.app/category/productivity.html): 29 servers
-- [AI & memory](https://mcp-status-directory.netlify.app/category/ai.html): 17 servers
-- [Other](https://mcp-status-directory.netlify.app/category/other.html): 38 servers
+- [Productivity](https://mcp-status-directory.netlify.app/category/productivity.html): 35 servers
+- [AI & memory](https://mcp-status-directory.netlify.app/category/ai.html): 19 servers
+- [Other](https://mcp-status-directory.netlify.app/category/other.html): 44 servers
 
 ## Recently added (last 14 days)
-- [basicmachines-co/basic-memory](https://mcp-status-directory.netlify.app/server/basicmachines-co-basic-memory.html): ai, 97/100 Healthy, 4,941 stars, added 2026-12-07
+- [kimtaeyoon83/mcp-server-youtube-transcript](https://mcp-status-directory.netlify.app/server/kimtaeyoon83-mcp-server-youtube-transcript.html): productivity, 96/100 Healthy, 615 stars, added 2026-12-14
+- [openbnb-org/mcp-server-airbnb](https://mcp-status-directory.netlify.app/server/openbnb-org-mcp-server-airbnb.html): other, 96/100 Healthy, 576 stars, added 2026-12-14
+- [anyproto/anytype-mcp](https://mcp-status-directory.netlify.app/server/anyproto-anytype-mcp.html): productivity, 95/100 Healthy, 561 stars, added 2026-12-14
+- [tugcantopaloglu/godot-mcp](https://mcp-status-directory.netlify.app/server/tugcantopaloglu-godot-mcp.html): other, 95/100 Healthy, 558 stars, added 2026-12-14
+- [domdomegg/airtable-mcp-server](https://mcp-status-directory.netlify.app/server/domdomegg-airtable-mcp-server.html): productivity, 95/100 Healthy, 456 stars, added 2026-12-14
+- [ivnvxd/mcp-server-odoo](https://mcp-status-directory.netlify.app/server/ivnvxd-mcp-server-odoo.html): productivity, 95/100 Healthy, 425 stars, added 2026-12-14
+- [Tiberriver256/mcp-server-azure-devops](https://mcp-status-directory.netlify.app/server/tiberriver256-mcp-server-azure-devops.html): devtools, 95/100 Healthy, 407 stars, added 2026-12-14
+- [tableau/tableau-mcp](https://mcp-status-directory.netlify.app/server/tableau-tableau-mcp.html): databases, 95/100 Healthy, 389 stars, added 2026-12-14
+- [apache/doris-mcp-server](https://mcp-status-directory.netlify.app/server/apache-doris-mcp-server.html): databases, 95/100 Healthy, 361 stars, added 2026-12-14
+- [bitwarden/mcp-server](https://mcp-status-directory.netlify.app/server/bitwarden-mcp-server.html): productivity, 95/100 Healthy, 350 stars, added 2026-12-14
+- [gimp-mcp/gimp-mcp](https://mcp-status-directory.netlify.app/server/gimp-mcp-gimp-mcp.html): other, 95/100 Healthy, 347 stars, added 2026-12-14
+- [supermemoryai/supermemory-mcp](https://mcp-status-directory.netlify.app/server/supermemoryai-supermemory-mcp.html): ai, 76/100 Healthy, 1,737 stars, added 2026-12-14
+- [Taxuspt/garmin_mcp](https://mcp-status-directory.netlify.app/server/taxuspt-garmin_mcp.html): other, 76/100 Healthy, 1,642 stars, added 2026-12-14
+- [jingcheng-chen/rhinomcp](https://mcp-status-directory.netlify.app/server/jingcheng-chen-rhinomcp.html): other, 76/100 Healthy, 1,284 stars, added 2026-12-14
+- [ref-tools/ref-tools-mcp](https://mcp-status-directory.netlify.app/server/ref-tools-ref-tools-mcp.html): devtools, 76/100 Healthy, 1,191 stars, added 2026-12-14
+- [marcelmarais/spotify-mcp-server](https://mcp-status-directory.netlify.app/server/marcelmarais-spotify-mcp-server.html): other, 75/100 Healthy, 539 stars, added 2026-12-14
+- [mondaycom/mcp](https://mcp-status-directory.netlify.app/server/mondaycom-mcp.html): productivity, 75/100 Healthy, 440 stars, added 2026-12-14
+- [radareorg/radare2-mcp](https://mcp-status-directory.netlify.app/server/radareorg-radare2-mcp.html): devtools, 75/100 Healthy, 397 stars, added 2026-12-14
+- [spences10/mcp-omnisearch](https://mcp-status-directory.netlify.app/server/spences10-mcp-omnisearch.html): search, 75/100 Healthy, 361 stars, added 2026-12-14
+- [huggingface/hf-mcp-server](https://mcp-status-directory.netlify.app/server/huggingface-hf-mcp-server.html): ai, 75/100 Healthy, 330 stars, added 2026-12-14
+- [basicmachines-co/basic-memory](https://mcp-status-directory.netlify.app/server/basicmachines-co-basic-memory.html): ai, 97/100 Healthy, 4,942 stars, added 2026-12-07
 - [vmoranv/jshookmcp](https://mcp-status-directory.netlify.app/server/vmoranv-jshookmcp.html): devtools, 97/100 Healthy, 2,156 stars, added 2026-12-07
 - [ClickHouse/mcp-clickhouse](https://mcp-status-directory.netlify.app/server/clickhouse-mcp-clickhouse.html): databases, 96/100 Healthy, 930 stars, added 2026-12-07
 - [resend/resend-mcp](https://mcp-status-directory.netlify.app/server/resend-resend-mcp.html): productivity, 96/100 Healthy, 592 stars, added 2026-12-07
@@ -49,12 +69,12 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [docker/mcp-gateway](https://mcp-status-directory.netlify.app/server/docker-mcp-gateway.html): devtools, 76/100 Healthy, 1,671 stars, added 2026-12-07
 - [getsentry/toolkit](https://mcp-status-directory.netlify.app/server/getsentry-toolkit.html): devtools, 76/100 Healthy, 992 stars, added 2026-12-07
 - [elastic/mcp-server-elasticsearch](https://mcp-status-directory.netlify.app/server/elastic-mcp-server-elasticsearch.html): databases, 76/100 Healthy, 744 stars, added 2026-12-07
-- [jfarcand/mirroir-mcp](https://mcp-status-directory.netlify.app/server/jfarcand-mirroir-mcp.html): devtools, 75/100 Healthy, 546 stars, added 2026-12-07
+- [jfarcand/mirroir-mcp](https://mcp-status-directory.netlify.app/server/jfarcand-mirroir-mcp.html): devtools, 75/100 Healthy, 547 stars, added 2026-12-07
 - [hypothesi/mcp-server-tauri](https://mcp-status-directory.netlify.app/server/hypothesi-mcp-server-tauri.html): devtools, 75/100 Healthy, 342 stars, added 2026-12-07
 - [neo4j/mcp](https://mcp-status-directory.netlify.app/server/neo4j-mcp.html): databases, 75/100 Healthy, 310 stars, added 2026-12-07
 - [chroma-core/chroma-mcp](https://mcp-status-directory.netlify.app/server/chroma-core-chroma-mcp.html): databases, 71/100 Stale, 605 stars, added 2026-12-07
 - [zilliztech/claude-context](https://mcp-status-directory.netlify.app/server/zilliztech-claude-context.html): devtools, 98/100 Healthy, 12,776 stars, added 2026-11-30
-- [ahujasid/ableton-mcp](https://mcp-status-directory.netlify.app/server/ahujasid-ableton-mcp.html): other, 97/100 Healthy, 3,570 stars, added 2026-11-30
+- [ahujasid/ableton-mcp](https://mcp-status-directory.netlify.app/server/ahujasid-ableton-mcp.html): other, 97/100 Healthy, 3,571 stars, added 2026-11-30
 - [timescale/pg-aiguide](https://mcp-status-directory.netlify.app/server/timescale-pg-aiguide.html): databases, 97/100 Healthy, 1,894 stars, added 2026-11-30
 - [regenrek/deepwiki-mcp](https://mcp-status-directory.netlify.app/server/regenrek-deepwiki-mcp.html): search, 96/100 Healthy, 1,395 stars, added 2026-11-30
 - [artokun/comfyui-mcp](https://mcp-status-directory.netlify.app/server/artokun-comfyui-mcp.html): ai, 96/100 Healthy, 1,010 stars, added 2026-11-30
@@ -68,10 +88,10 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [postmanlabs/postman-mcp-server](https://mcp-status-directory.netlify.app/server/postmanlabs-postman-mcp-server.html): devtools, 95/100 Healthy, 338 stars, added 2026-11-30
 - [Gentleman-Programming/engram](https://mcp-status-directory.netlify.app/server/gentleman-programming-engram.html): ai, 78/100 Healthy, 8,561 stars, added 2026-11-30
 - [sirkirby/unifi-mcp](https://mcp-status-directory.netlify.app/server/sirkirby-unifi-mcp.html): cloud, 76/100 Healthy, 1,288 stars, added 2026-11-30
-- [cloudflare/mcp](https://mcp-status-directory.netlify.app/server/cloudflare-mcp.html): cloud, 76/100 Healthy, 1,263 stars, added 2026-11-30
+- [cloudflare/mcp](https://mcp-status-directory.netlify.app/server/cloudflare-mcp.html): cloud, 76/100 Healthy, 1,264 stars, added 2026-11-30
 - [hetpatel-11/Adobe_Premiere_Pro_MCP](https://mcp-status-directory.netlify.app/server/hetpatel-11-adobe_premiere_pro_mcp.html): other, 76/100 Healthy, 1,048 stars, added 2026-11-30
 - [jina-ai/MCP](https://mcp-status-directory.netlify.app/server/jina-ai-mcp.html): search, 76/100 Healthy, 938 stars, added 2026-11-30
-- [puran-water/autocad-mcp](https://mcp-status-directory.netlify.app/server/puran-water-autocad-mcp.html): other, 76/100 Healthy, 760 stars, added 2026-11-30
+- [puran-water/autocad-mcp](https://mcp-status-directory.netlify.app/server/puran-water-autocad-mcp.html): other, 76/100 Healthy, 761 stars, added 2026-11-30
 - [apollographql/apollo-mcp-server](https://mcp-status-directory.netlify.app/server/apollographql-apollo-mcp-server.html): devtools, 75/100 Healthy, 323 stars, added 2026-11-30
 
 ## Best MCP server for specific tools (https://mcp-status-directory.netlify.app/best-mcp-server-for.html)
@@ -83,21 +103,21 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - Excel: haris-musa/excel-mcp-server (97), sbroenne/mcp-server-excel (76)
 - PDF and document conversion: zcaceres/markdownify-mcp (97), docling-project/docling-mcp (96)
 - Diagrams (draw.io, Excalidraw, charts): yctimlin/mcp_excalidraw (97), jgraph/drawio-mcp (78), antvis/mcp-server-chart (77), lgazo/drawio-mcp-server (76), excalidraw/excalidraw-mcp (58)
-- Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg): mrexodia/ida-pro-mcp (98), vmoranv/jshookmcp (97), HexRaysSA/ida-mcp (97), svnscha/mcp-windbg (96), cyberkaida/reverse-engineering-assistant (96), bethington/ghidra-mcp (78), zinja-coder/jadx-ai-mcp (77), duty1g/x64dbg-mcp-server (77), LaurieWired/GhidraMCP (68)
+- Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg): mrexodia/ida-pro-mcp (98), vmoranv/jshookmcp (97), HexRaysSA/ida-mcp (97), svnscha/mcp-windbg (96), cyberkaida/reverse-engineering-assistant (96), bethington/ghidra-mcp (78), zinja-coder/jadx-ai-mcp (77), duty1g/x64dbg-mcp-server (77), radareorg/radare2-mcp (75), LaurieWired/GhidraMCP (68)
 - Code search and retrieval: oraios/serena (99), zilliztech/claude-context (98), MinishLab/semble (98), vitali87/code-graph-rag (97), CodeGraphContext/CodeGraphContext (97), jgravelle/jcodemunch-mcp (97), DeusData/codebase-memory-mcp (79)
 - Code quality (SonarQube): SonarSource/sonarqube-mcp-server (76)
 - NixOS: utensils/mcp-nixos (96)
 - Unreal Engine: ChiR24/Unreal_mcp (76), chongdashu/unreal-mcp (52)
 - Unity: CoplayDev/unity-mcp (78), IvanMurzak/Unity-MCP (77)
 - Robotics (ROS): robotmcp/ros-mcp-server (96)
-- Private web search: KnockOutEZ/wigolo (97), brave/brave-search-mcp-server (96), ihor-sokoliuk/mcp-searxng (96), kagisearch/kagimcp (96), nickclyde/duckduckgo-mcp-server (76)
+- Private web search: KnockOutEZ/wigolo (98), brave/brave-search-mcp-server (96), ihor-sokoliuk/mcp-searxng (96), kagisearch/kagimcp (96), nickclyde/duckduckgo-mcp-server (76)
 - Reddit: karanb192/reddit-mcp-buddy (96)
 - Stock trading and market data: atilaahmettaner/tradingview-mcp (97), alpacahq/alpaca-mcp-server (96), financial-datasets/mcp-server (52)
 - Stealth / anti-bot browsing: vibheksoni/stealth-browser-mcp (97), brightdata/brightdata-mcp (97)
-- Task management: sooperset/mcp-atlassian (98), Doist/todoist-mcp (96), makeplane/plane-mcp-server (95), atlassian/atlassian-mcp-server (76)
+- Task management: sooperset/mcp-atlassian (98), Doist/todoist-mcp (96), makeplane/plane-mcp-server (95), atlassian/atlassian-mcp-server (76), mondaycom/mcp (75)
 - Messaging (Slack, WhatsApp, Telegram, LINE): line/line-bot-mcp-server (96), chigwell/telegram-mcp (77), korotovsky/slack-mcp-server (57), lharries/whatsapp-mcp (53)
 - Obsidian: bitbonsai/mcpvault (96), cyanheads/obsidian-mcp-server (96), coddingtonbear/obsidian-local-rest-api (77), MarkusPfundstein/mcp-obsidian (57)
-- YouTube (transcripts and channel management): jkawamoto/mcp-youtube-transcript (95), eat-pray-ai/yutu (76)
+- YouTube (transcripts and channel management): kimtaeyoon83/mcp-server-youtube-transcript (96), jkawamoto/mcp-youtube-transcript (95), eat-pray-ai/yutu (76)
 - CAD (FreeCAD, KiCad, AutoCAD): neka-nat/freecad-mcp (97), mixelpixx/KiCAD-MCP-Server (77), puran-water/autocad-mcp (76)
 - Photoshop: alisaitteke/photoshop-mcp (96)
 - Maps and geocoding: mapbox/mcp-server (95)
@@ -111,7 +131,7 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - Figma: GLips/Figma-Context-MCP (98), southleft/figma-console-mcp (97), grab/cursor-talk-to-figma-mcp (58)
 - Telegram: chigwell/telegram-mcp (77)
 - SEO and Google Search Console: googleanalytics/google-analytics-mcp (97), AminForou/mcp-gsc (97)
-- Godot game engine: hi-godot/godot-ai (97), Coding-Solo/godot-mcp (58)
+- Godot game engine: hi-godot/godot-ai (97), tugcantopaloglu/godot-mcp (95), Coding-Solo/godot-mcp (58)
 - macOS apps (Messages, Contacts, Reminders, screenshots): openclaw/Peekaboo (97), mattt/iMCP (77), supermemoryai/apple-mcp (32)
 - Web scraping and crawling for LLMs: apify/apify-mcp-server (99), firecrawl/firecrawl-mcp-server (98), 0xMassi/webclaw (77), fastcrw/crw (76), jina-ai/MCP (76), coleam00/mcp-crawl4ai-rag (52)
 - AWS and Azure: awslabs/mcp (78), microsoft/mcp (77), aws/agent-toolkit-for-aws (77)
@@ -128,8 +148,8 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - Video editing (Premiere Pro, DaVinci Resolve): samuelgursky/davinci-resolve-mcp (97), hetpatel-11/Adobe_Premiere_Pro_MCP (76)
 - ComfyUI image generation: artokun/comfyui-mcp (96)
 - Google Docs and Sheets: taylorwilsdon/google_workspace_mcp (97), a-bonus/google-docs-mcp (96)
-- Persistent memory for coding agents: basicmachines-co/basic-memory (97), doobidoo/mcp-memory-service (97), DeusData/codebase-memory-mcp (79), Gentleman-Programming/engram (78)
-- Library and repo documentation lookup (DeepWiki, Context7): regenrek/deepwiki-mcp (96), upstash/context7 (80)
+- Persistent memory for coding agents: basicmachines-co/basic-memory (97), doobidoo/mcp-memory-service (97), DeusData/codebase-memory-mcp (79), Gentleman-Programming/engram (78), supermemoryai/supermemory-mcp (76)
+- Library and repo documentation lookup (DeepWiki, Context7): regenrek/deepwiki-mcp (96), upstash/context7 (80), ref-tools/ref-tools-mcp (76)
 - Project management (Plane): makeplane/plane-mcp-server (95)
 - Vector databases (Pinecone, Chroma, Qdrant): pinecone-io/pinecone-mcp (94), qdrant/mcp-server-qdrant (76), chroma-core/chroma-mcp (71)
 - Graph databases (Neo4j): neo4j/mcp (75)
@@ -140,11 +160,26 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - Local RAG over your own documents: shinpr/mcp-local-rag (95), coleam00/mcp-crawl4ai-rag (52)
 - AI image generation (Gemini Nano Banana, ComfyUI): artokun/comfyui-mcp (96), zhongweili/nanobanana-mcp-server (95)
 - Structured web data extraction (AgentQL, Firecrawl, Apify): apify/apify-mcp-server (99), firecrawl/firecrawl-mcp-server (98), tinyfish-io/agentql-mcp (95)
-- Fitness and Strava: r-huijts/strava-mcp (95)
+- Fitness and Strava: r-huijts/strava-mcp (95), Taxuspt/garmin_mcp (76)
 - Tauri desktop app development: hypothesi/mcp-server-tauri (75)
 - Authentication and identity (Auth0): auth0/auth0-mcp-server (94)
 - MCP gateway for Docker containers: docker/mcp-gateway (76)
 - China rail tickets (12306): Joooook/12306-mcp (77)
+- Hugging Face Hub (models, datasets, Spaces): huggingface/hf-mcp-server (75)
+- Password manager (Bitwarden): bitwarden/mcp-server (95)
+- Business intelligence dashboards (Tableau, Power BI): tableau/tableau-mcp (95), microsoft/powerbi-modeling-mcp (76)
+- Garmin Connect fitness data: r-huijts/strava-mcp (95), Taxuspt/garmin_mcp (76)
+- Travel search (Airbnb, flights): punitarani/fli (97), openbnb-org/mcp-server-airbnb (96)
+- Spotify: marcelmarais/spotify-mcp-server (75)
+- Airtable: domdomegg/airtable-mcp-server (95)
+- monday.com: mondaycom/mcp (75)
+- Azure DevOps: microsoft/azure-devops-mcp (97), Tiberriver256/mcp-server-azure-devops (95)
+- OLAP analytics databases (Apache Doris, ClickHouse): ClickHouse/mcp-clickhouse (96), apache/doris-mcp-server (95)
+- Multi-engine web search (Tavily, Brave, Kagi, Perplexity in one server): tavily-ai/tavily-mcp (97), brave/brave-search-mcp-server (96), kagisearch/kagimcp (96), spences10/mcp-omnisearch (75)
+- Anytype: anyproto/anytype-mcp (95)
+- Image editing (GIMP, Photoshop): alisaitteke/photoshop-mcp (96), gimp-mcp/gimp-mcp (95)
+- 3D modeling (Blender, Rhino): ahujasid/mcp-for-blender (99), jingcheng-chen/rhinomcp (76)
+- ERP (Odoo): ivnvxd/mcp-server-odoo (95)
 
 ## Comparisons
 - [playwright-mcp vs chrome-devtools-mcp vs browser-tools-mcp comparison](https://mcp-status-directory.netlify.app/compare/playwright-mcp-vs-chrome-devtools-mcp-vs-browser-tools-mcp.html): ChromeDevTools/chrome-devtools-mcp has the highest health score (100/100) as of 2026-12-14.
@@ -172,49 +207,52 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [pinecone-mcp vs chroma-mcp vs mcp-server-qdrant comparison](https://mcp-status-directory.netlify.app/compare/pinecone-mcp-vs-chroma-mcp-vs-qdrant-mcp.html): pinecone-io/pinecone-mcp has the highest health score (94/100) as of 2026-12-14.
 - [basic-memory vs mcp-memory-service vs engram comparison](https://mcp-status-directory.netlify.app/compare/basic-memory-vs-mcp-memory-service-vs-engram.html): Tie on health score: basicmachines-co/basic-memory and doobidoo/mcp-memory-service (97/100) as of 2026-12-14.
 - [agentql-mcp vs firecrawl-mcp-server vs apify-mcp-server comparison](https://mcp-status-directory.netlify.app/compare/agentql-mcp-vs-firecrawl-mcp-vs-apify-mcp.html): apify/apify-mcp-server has the highest health score (99/100) as of 2026-12-14.
+- [godot-ai vs godot-mcp vs godot-mcp comparison](https://mcp-status-directory.netlify.app/compare/godot-mcp-servers-comparison.html): hi-godot/godot-ai has the highest health score (97/100) as of 2026-12-14.
+- [mcp-youtube-transcript vs mcp-server-youtube-transcript comparison](https://mcp-status-directory.netlify.app/compare/youtube-transcript-mcp-comparison.html): kimtaeyoon83/mcp-server-youtube-transcript has the highest health score (96/100) as of 2026-12-14.
+- [azure-devops-mcp vs mcp-server-azure-devops comparison](https://mcp-status-directory.netlify.app/compare/azure-devops-mcp-vs-mcp-server-azure-devops.html): microsoft/azure-devops-mcp has the highest health score (97/100) as of 2026-12-14.
 
 ## Server pages
-- [ChromeDevTools/chrome-devtools-mcp MCP server](https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html): ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 63,590 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [microsoft/playwright-mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-playwright-mcp.html): microsoft/playwright-mcp MCP server: health 99/100 (Healthy), 41,003 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [ahujasid/mcp-for-blender MCP server](https://mcp-status-directory.netlify.app/server/ahujasid-mcp-for-blender.html): ahujasid/mcp-for-blender MCP server: health 99/100 (Healthy), 38,874 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [oraios/serena MCP server](https://mcp-status-directory.netlify.app/server/oraios-serena.html): oraios/serena MCP server: health 99/100 (Healthy), 32,214 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [czlonkowski/n8n-mcp MCP server](https://mcp-status-directory.netlify.app/server/czlonkowski-n8n-mcp.html): czlonkowski/n8n-mcp MCP server: health 99/100 (Healthy), 23,383 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [apify/apify-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/apify-apify-mcp-server.html): apify/apify-mcp-server MCP server: health 99/100 (Healthy), 20,704 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [ChromeDevTools/chrome-devtools-mcp MCP server](https://mcp-status-directory.netlify.app/server/chromedevtools-chrome-devtools-mcp.html): ChromeDevTools/chrome-devtools-mcp MCP server: health 100/100 (Healthy), 63,598 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [microsoft/playwright-mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-playwright-mcp.html): microsoft/playwright-mcp MCP server: health 99/100 (Healthy), 41,006 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [ahujasid/mcp-for-blender MCP server](https://mcp-status-directory.netlify.app/server/ahujasid-mcp-for-blender.html): ahujasid/mcp-for-blender MCP server: health 99/100 (Healthy), 38,887 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [oraios/serena MCP server](https://mcp-status-directory.netlify.app/server/oraios-serena.html): oraios/serena MCP server: health 99/100 (Healthy), 32,216 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [czlonkowski/n8n-mcp MCP server](https://mcp-status-directory.netlify.app/server/czlonkowski-n8n-mcp.html): czlonkowski/n8n-mcp MCP server: health 99/100 (Healthy), 23,384 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [apify/apify-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/apify-apify-mcp-server.html): apify/apify-mcp-server MCP server: health 99/100 (Healthy), 20,714 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [GLips/Figma-Context-MCP MCP server](https://mcp-status-directory.netlify.app/server/glips-figma-context-mcp.html): GLips/Figma-Context-MCP MCP server: health 98/100 (Healthy), 16,442 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [mrexodia/ida-pro-mcp MCP server](https://mcp-status-directory.netlify.app/server/mrexodia-ida-pro-mcp.html): mrexodia/ida-pro-mcp MCP server: health 98/100 (Healthy), 13,753 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [CursorTouch/Windows-MCP MCP server](https://mcp-status-directory.netlify.app/server/cursortouch-windows-mcp.html): CursorTouch/Windows-MCP MCP server: health 98/100 (Healthy), 12,887 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [CursorTouch/Windows-MCP MCP server](https://mcp-status-directory.netlify.app/server/cursortouch-windows-mcp.html): CursorTouch/Windows-MCP MCP server: health 98/100 (Healthy), 12,889 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [zilliztech/claude-context MCP server](https://mcp-status-directory.netlify.app/server/zilliztech-claude-context.html): zilliztech/claude-context MCP server: health 98/100 (Healthy), 12,776 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [BeehiveInnovations/pal-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/beehiveinnovations-pal-mcp-server.html): BeehiveInnovations/pal-mcp-server MCP server: health 98/100 (Healthy), 11,910 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [mobile-next/mobile-mcp MCP server](https://mcp-status-directory.netlify.app/server/mobile-next-mobile-mcp.html): mobile-next/mobile-mcp MCP server: health 98/100 (Healthy), 11,338 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [wonderwhy-er/DesktopCommanderMCP MCP server](https://mcp-status-directory.netlify.app/server/wonderwhy-er-desktopcommandermcp.html): wonderwhy-er/DesktopCommanderMCP MCP server: health 98/100 (Healthy), 10,607 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [homeassistant-ai/ha-mcp MCP server](https://mcp-status-directory.netlify.app/server/homeassistant-ai-ha-mcp.html): homeassistant-ai/ha-mcp MCP server: health 98/100 (Healthy), 8,434 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [homeassistant-ai/ha-mcp MCP server](https://mcp-status-directory.netlify.app/server/homeassistant-ai-ha-mcp.html): homeassistant-ai/ha-mcp MCP server: health 98/100 (Healthy), 8,435 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [firecrawl/firecrawl-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/firecrawl-firecrawl-mcp-server.html): firecrawl/firecrawl-mcp-server MCP server: health 98/100 (Healthy), 8,063 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [21st-dev/magic-mcp MCP server](https://mcp-status-directory.netlify.app/server/21st-dev-magic-mcp.html): 21st-dev/magic-mcp MCP server: health 98/100 (Healthy), 7,015 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [21st-dev/magic-mcp MCP server](https://mcp-status-directory.netlify.app/server/21st-dev-magic-mcp.html): 21st-dev/magic-mcp MCP server: health 98/100 (Healthy), 7,016 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [jacob-bd/gemini-notebook-mcp-cli MCP server](https://mcp-status-directory.netlify.app/server/jacob-bd-gemini-notebook-mcp-cli.html): jacob-bd/gemini-notebook-mcp-cli MCP server: health 98/100 (Healthy), 6,728 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [getsentry/MobileBuildMCP MCP server](https://mcp-status-directory.netlify.app/server/getsentry-mobilebuildmcp.html): getsentry/MobileBuildMCP MCP server: health 98/100 (Healthy), 6,648 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [MinishLab/semble MCP server](https://mcp-status-directory.netlify.app/server/minishlab-semble.html): MinishLab/semble MCP server: health 98/100 (Healthy), 6,562 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [54yyyu/zotero-mcp MCP server](https://mcp-status-directory.netlify.app/server/54yyyu-zotero-mcp.html): 54yyyu/zotero-mcp MCP server: health 98/100 (Healthy), 6,420 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [54yyyu/zotero-mcp MCP server](https://mcp-status-directory.netlify.app/server/54yyyu-zotero-mcp.html): 54yyyu/zotero-mcp MCP server: health 98/100 (Healthy), 6,421 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [sooperset/mcp-atlassian MCP server](https://mcp-status-directory.netlify.app/server/sooperset-mcp-atlassian.html): sooperset/mcp-atlassian MCP server: health 98/100 (Healthy), 6,205 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [callstack/agent-device MCP server](https://mcp-status-directory.netlify.app/server/callstack-agent-device.html): callstack/agent-device MCP server: health 98/100 (Healthy), 5,722 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [KnockOutEZ/wigolo MCP server](https://mcp-status-directory.netlify.app/server/knockoutez-wigolo.html): KnockOutEZ/wigolo MCP server: health 97/100 (Healthy), 5,623 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [KnockOutEZ/wigolo MCP server](https://mcp-status-directory.netlify.app/server/knockoutez-wigolo.html): KnockOutEZ/wigolo MCP server: health 98/100 (Healthy), 5,624 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [openclaw/Peekaboo MCP server](https://mcp-status-directory.netlify.app/server/openclaw-peekaboo.html): openclaw/Peekaboo MCP server: health 97/100 (Healthy), 5,611 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [vitali87/code-graph-rag MCP server](https://mcp-status-directory.netlify.app/server/vitali87-code-graph-rag.html): vitali87/code-graph-rag MCP server: health 97/100 (Healthy), 5,481 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [atilaahmettaner/tradingview-mcp MCP server](https://mcp-status-directory.netlify.app/server/atilaahmettaner-tradingview-mcp.html): atilaahmettaner/tradingview-mcp MCP server: health 97/100 (Healthy), 5,414 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [exa-labs/exa-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/exa-labs-exa-mcp-server.html): exa-labs/exa-mcp-server MCP server: health 97/100 (Healthy), 5,333 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [basicmachines-co/basic-memory MCP server](https://mcp-status-directory.netlify.app/server/basicmachines-co-basic-memory.html): basicmachines-co/basic-memory MCP server: health 97/100 (Healthy), 4,941 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [basicmachines-co/basic-memory MCP server](https://mcp-status-directory.netlify.app/server/basicmachines-co-basic-memory.html): basicmachines-co/basic-memory MCP server: health 97/100 (Healthy), 4,942 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [samuelgursky/davinci-resolve-mcp MCP server](https://mcp-status-directory.netlify.app/server/samuelgursky-davinci-resolve-mcp.html): samuelgursky/davinci-resolve-mcp MCP server: health 97/100 (Healthy), 4,763 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [makenotion/notion-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/makenotion-notion-mcp-server.html): makenotion/notion-mcp-server MCP server: health 97/100 (Healthy), 4,747 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [CodeGraphContext/CodeGraphContext MCP server](https://mcp-status-directory.netlify.app/server/codegraphcontext-codegraphcontext.html): CodeGraphContext/CodeGraphContext MCP server: health 97/100 (Healthy), 4,485 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [stickerdaniel/linkedin-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/stickerdaniel-linkedin-mcp-server.html): stickerdaniel/linkedin-mcp-server MCP server: health 97/100 (Healthy), 4,482 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [haris-musa/excel-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/haris-musa-excel-mcp-server.html): haris-musa/excel-mcp-server MCP server: health 97/100 (Healthy), 4,420 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [hi-godot/godot-ai MCP server](https://mcp-status-directory.netlify.app/server/hi-godot-godot-ai.html): hi-godot/godot-ai MCP server: health 97/100 (Healthy), 4,099 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [googleanalytics/google-analytics-mcp MCP server](https://mcp-status-directory.netlify.app/server/googleanalytics-google-analytics-mcp.html): googleanalytics/google-analytics-mcp MCP server: health 97/100 (Healthy), 3,977 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [hi-godot/godot-ai MCP server](https://mcp-status-directory.netlify.app/server/hi-godot-godot-ai.html): hi-godot/godot-ai MCP server: health 97/100 (Healthy), 4,100 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [googleanalytics/google-analytics-mcp MCP server](https://mcp-status-directory.netlify.app/server/googleanalytics-google-analytics-mcp.html): googleanalytics/google-analytics-mcp MCP server: health 97/100 (Healthy), 3,978 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [Minidoracat/mcp-feedback-enhanced MCP server](https://mcp-status-directory.netlify.app/server/minidoracat-mcp-feedback-enhanced.html): Minidoracat/mcp-feedback-enhanced MCP server: health 97/100 (Healthy), 3,744 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [neka-nat/freecad-mcp MCP server](https://mcp-status-directory.netlify.app/server/neka-nat-freecad-mcp.html): neka-nat/freecad-mcp MCP server: health 97/100 (Healthy), 3,730 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [taylorwilsdon/google_workspace_mcp MCP server](https://mcp-status-directory.netlify.app/server/taylorwilsdon-google_workspace_mcp.html): taylorwilsdon/google_workspace_mcp MCP server: health 97/100 (Healthy), 3,659 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [southleft/figma-console-mcp MCP server](https://mcp-status-directory.netlify.app/server/southleft-figma-console-mcp.html): southleft/figma-console-mcp MCP server: health 97/100 (Healthy), 3,592 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [ahujasid/ableton-mcp MCP server](https://mcp-status-directory.netlify.app/server/ahujasid-ableton-mcp.html): ahujasid/ableton-mcp MCP server: health 97/100 (Healthy), 3,570 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [punitarani/fli MCP server](https://mcp-status-directory.netlify.app/server/punitarani-fli.html): punitarani/fli MCP server: health 97/100 (Healthy), 3,565 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [ahujasid/ableton-mcp MCP server](https://mcp-status-directory.netlify.app/server/ahujasid-ableton-mcp.html): ahujasid/ableton-mcp MCP server: health 97/100 (Healthy), 3,571 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [punitarani/fli MCP server](https://mcp-status-directory.netlify.app/server/punitarani-fli.html): punitarani/fli MCP server: health 97/100 (Healthy), 3,566 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [crystaldba/postgres-mcp MCP server](https://mcp-status-directory.netlify.app/server/crystaldba-postgres-mcp.html): crystaldba/postgres-mcp MCP server: health 97/100 (Healthy), 3,540 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [vibheksoni/stealth-browser-mcp MCP server](https://mcp-status-directory.netlify.app/server/vibheksoni-stealth-browser-mcp.html): vibheksoni/stealth-browser-mcp MCP server: health 97/100 (Healthy), 3,438 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [blazickjp/arxiv-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/blazickjp-arxiv-mcp-server.html): blazickjp/arxiv-mcp-server MCP server: health 97/100 (Healthy), 3,340 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
@@ -223,13 +261,13 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [dgunning/edgartools MCP server](https://mcp-status-directory.netlify.app/server/dgunning-edgartools.html): dgunning/edgartools MCP server: health 97/100 (Healthy), 2,968 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [jgravelle/jcodemunch-mcp MCP server](https://mcp-status-directory.netlify.app/server/jgravelle-jcodemunch-mcp.html): jgravelle/jcodemunch-mcp MCP server: health 97/100 (Healthy), 2,901 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [brightdata/brightdata-mcp MCP server](https://mcp-status-directory.netlify.app/server/brightdata-brightdata-mcp.html): brightdata/brightdata-mcp MCP server: health 97/100 (Healthy), 2,805 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [yctimlin/mcp_excalidraw MCP server](https://mcp-status-directory.netlify.app/server/yctimlin-mcp_excalidraw.html): yctimlin/mcp_excalidraw MCP server: health 97/100 (Healthy), 2,750 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [yctimlin/mcp_excalidraw MCP server](https://mcp-status-directory.netlify.app/server/yctimlin-mcp_excalidraw.html): yctimlin/mcp_excalidraw MCP server: health 97/100 (Healthy), 2,751 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [perplexityai/modelcontextprotocol MCP server](https://mcp-status-directory.netlify.app/server/perplexityai-modelcontextprotocol.html): perplexityai/modelcontextprotocol MCP server: health 97/100 (Healthy), 2,693 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [tavily-ai/tavily-mcp MCP server](https://mcp-status-directory.netlify.app/server/tavily-ai-tavily-mcp.html): tavily-ai/tavily-mcp MCP server: health 97/100 (Healthy), 2,522 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [tavily-ai/tavily-mcp MCP server](https://mcp-status-directory.netlify.app/server/tavily-ai-tavily-mcp.html): tavily-ai/tavily-mcp MCP server: health 97/100 (Healthy), 2,523 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [AminForou/mcp-gsc MCP server](https://mcp-status-directory.netlify.app/server/aminforou-mcp-gsc.html): AminForou/mcp-gsc MCP server: health 97/100 (Healthy), 2,399 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [jamubc/gemini-mcp-tool MCP server](https://mcp-status-directory.netlify.app/server/jamubc-gemini-mcp-tool.html): jamubc/gemini-mcp-tool MCP server: health 97/100 (Healthy), 2,329 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [jamubc/gemini-mcp-tool MCP server](https://mcp-status-directory.netlify.app/server/jamubc-gemini-mcp-tool.html): jamubc/gemini-mcp-tool MCP server: health 97/100 (Healthy), 2,330 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [joshuayoes/ios-simulator-mcp MCP server](https://mcp-status-directory.netlify.app/server/joshuayoes-ios-simulator-mcp.html): joshuayoes/ios-simulator-mcp MCP server: health 97/100 (Healthy), 2,245 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [doobidoo/mcp-memory-service MCP server](https://mcp-status-directory.netlify.app/server/doobidoo-mcp-memory-service.html): doobidoo/mcp-memory-service MCP server: health 97/100 (Healthy), 2,207 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [doobidoo/mcp-memory-service MCP server](https://mcp-status-directory.netlify.app/server/doobidoo-mcp-memory-service.html): doobidoo/mcp-memory-service MCP server: health 97/100 (Healthy), 2,208 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [vmoranv/jshookmcp MCP server](https://mcp-status-directory.netlify.app/server/vmoranv-jshookmcp.html): vmoranv/jshookmcp MCP server: health 97/100 (Healthy), 2,156 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [zereight/gitlab-mcp MCP server](https://mcp-status-directory.netlify.app/server/zereight-gitlab-mcp.html): zereight/gitlab-mcp MCP server: health 97/100 (Healthy), 2,153 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [microsoft/azure-devops-mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-azure-devops-mcp.html): microsoft/azure-devops-mcp MCP server: health 97/100 (Healthy), 2,115 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
@@ -241,20 +279,20 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [brave/brave-search-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/brave-brave-search-mcp-server.html): brave/brave-search-mcp-server MCP server: health 96/100 (Healthy), 1,635 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [Flux159/mcp-server-kubernetes MCP server](https://mcp-status-directory.netlify.app/server/flux159-mcp-server-kubernetes.html): Flux159/mcp-server-kubernetes MCP server: health 96/100 (Healthy), 1,621 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [akfamily/aktools MCP server](https://mcp-status-directory.netlify.app/server/akfamily-aktools.html): akfamily/aktools MCP server: health 96/100 (Healthy), 1,599 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [robotmcp/ros-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/robotmcp-ros-mcp-server.html): robotmcp/ros-mcp-server MCP server: health 96/100 (Healthy), 1,561 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [robotmcp/ros-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/robotmcp-ros-mcp-server.html): robotmcp/ros-mcp-server MCP server: health 96/100 (Healthy), 1,562 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [ihor-sokoliuk/mcp-searxng MCP server](https://mcp-status-directory.netlify.app/server/ihor-sokoliuk-mcp-searxng.html): ihor-sokoliuk/mcp-searxng MCP server: health 96/100 (Healthy), 1,418 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [regenrek/deepwiki-mcp MCP server](https://mcp-status-directory.netlify.app/server/regenrek-deepwiki-mcp.html): regenrek/deepwiki-mcp MCP server: health 96/100 (Healthy), 1,395 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [datalayer/jupyter-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/datalayer-jupyter-mcp-server.html): datalayer/jupyter-mcp-server MCP server: health 96/100 (Healthy), 1,340 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [Softeria/ms-365-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/softeria-ms-365-mcp-server.html): Softeria/ms-365-mcp-server MCP server: health 96/100 (Healthy), 1,216 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [Softeria/ms-365-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/softeria-ms-365-mcp-server.html): Softeria/ms-365-mcp-server MCP server: health 96/100 (Healthy), 1,217 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [alpacahq/alpaca-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/alpacahq-alpaca-mcp-server.html): alpacahq/alpaca-mcp-server MCP server: health 96/100 (Healthy), 1,177 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [alisaitteke/photoshop-mcp MCP server](https://mcp-status-directory.netlify.app/server/alisaitteke-photoshop-mcp.html): alisaitteke/photoshop-mcp MCP server: health 96/100 (Healthy), 1,091 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [alisaitteke/photoshop-mcp MCP server](https://mcp-status-directory.netlify.app/server/alisaitteke-photoshop-mcp.html): alisaitteke/photoshop-mcp MCP server: health 96/100 (Healthy), 1,093 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [artokun/comfyui-mcp MCP server](https://mcp-status-directory.netlify.app/server/artokun-comfyui-mcp.html): artokun/comfyui-mcp MCP server: health 96/100 (Healthy), 1,010 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [cyberkaida/reverse-engineering-assistant MCP server](https://mcp-status-directory.netlify.app/server/cyberkaida-reverse-engineering-assistant.html): cyberkaida/reverse-engineering-assistant MCP server: health 96/100 (Healthy), 1,007 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [tufantunc/ssh-mcp MCP server](https://mcp-status-directory.netlify.app/server/tufantunc-ssh-mcp.html): tufantunc/ssh-mcp MCP server: health 96/100 (Healthy), 953 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [tufantunc/ssh-mcp MCP server](https://mcp-status-directory.netlify.app/server/tufantunc-ssh-mcp.html): tufantunc/ssh-mcp MCP server: health 96/100 (Healthy), 954 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [CursorTouch/Android-MCP MCP server](https://mcp-status-directory.netlify.app/server/cursortouch-android-mcp.html): CursorTouch/Android-MCP MCP server: health 96/100 (Healthy), 951 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [ClickHouse/mcp-clickhouse MCP server](https://mcp-status-directory.netlify.app/server/clickhouse-mcp-clickhouse.html): ClickHouse/mcp-clickhouse MCP server: health 96/100 (Healthy), 930 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [karanb192/reddit-mcp-buddy MCP server](https://mcp-status-directory.netlify.app/server/karanb192-reddit-mcp-buddy.html): karanb192/reddit-mcp-buddy MCP server: health 96/100 (Healthy), 927 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [utensils/mcp-nixos MCP server](https://mcp-status-directory.netlify.app/server/utensils-mcp-nixos.html): utensils/mcp-nixos MCP server: health 96/100 (Healthy), 905 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [utensils/mcp-nixos MCP server](https://mcp-status-directory.netlify.app/server/utensils-mcp-nixos.html): utensils/mcp-nixos MCP server: health 96/100 (Healthy), 906 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [vercel/next-devtools-mcp MCP server](https://mcp-status-directory.netlify.app/server/vercel-next-devtools-mcp.html): vercel/next-devtools-mcp MCP server: health 96/100 (Healthy), 836 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [line/line-bot-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/line-line-bot-mcp-server.html): line/line-bot-mcp-server MCP server: health 96/100 (Healthy), 818 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [docling-project/docling-mcp MCP server](https://mcp-status-directory.netlify.app/server/docling-project-docling-mcp.html): docling-project/docling-mcp MCP server: health 96/100 (Healthy), 814 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
@@ -268,53 +306,64 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [StuMason/coolify-mcp MCP server](https://mcp-status-directory.netlify.app/server/stumason-coolify-mcp.html): StuMason/coolify-mcp MCP server: health 96/100 (Healthy), 632 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [dbt-labs/dbt-mcp MCP server](https://mcp-status-directory.netlify.app/server/dbt-labs-dbt-mcp.html): dbt-labs/dbt-mcp MCP server: health 96/100 (Healthy), 628 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [argoproj-labs/mcp-for-argocd MCP server](https://mcp-status-directory.netlify.app/server/argoproj-labs-mcp-for-argocd.html): argoproj-labs/mcp-for-argocd MCP server: health 96/100 (Healthy), 619 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [kimtaeyoon83/mcp-server-youtube-transcript MCP server](https://mcp-status-directory.netlify.app/server/kimtaeyoon83-mcp-server-youtube-transcript.html): kimtaeyoon83/mcp-server-youtube-transcript MCP server: health 96/100 (Healthy), 615 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [resend/resend-mcp MCP server](https://mcp-status-directory.netlify.app/server/resend-resend-mcp.html): resend/resend-mcp MCP server: health 96/100 (Healthy), 592 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [kagisearch/kagimcp MCP server](https://mcp-status-directory.netlify.app/server/kagisearch-kagimcp.html): kagisearch/kagimcp MCP server: health 96/100 (Healthy), 586 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [openbnb-org/mcp-server-airbnb MCP server](https://mcp-status-directory.netlify.app/server/openbnb-org-mcp-server-airbnb.html): openbnb-org/mcp-server-airbnb MCP server: health 96/100 (Healthy), 576 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [bvisible/mcp-ssh-manager MCP server](https://mcp-status-directory.netlify.app/server/bvisible-mcp-ssh-manager.html): bvisible/mcp-ssh-manager MCP server: health 96/100 (Healthy), 574 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [Doist/todoist-mcp MCP server](https://mcp-status-directory.netlify.app/server/doist-todoist-mcp.html): Doist/todoist-mcp MCP server: health 96/100 (Healthy), 569 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [anyproto/anytype-mcp MCP server](https://mcp-status-directory.netlify.app/server/anyproto-anytype-mcp.html): anyproto/anytype-mcp MCP server: health 95/100 (Healthy), 561 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [tugcantopaloglu/godot-mcp MCP server](https://mcp-status-directory.netlify.app/server/tugcantopaloglu-godot-mcp.html): tugcantopaloglu/godot-mcp MCP server: health 95/100 (Healthy), 558 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [motherduckdb/mcp-server-motherduck MCP server](https://mcp-status-directory.netlify.app/server/motherduckdb-mcp-server-motherduck.html): motherduckdb/mcp-server-motherduck MCP server: health 95/100 (Healthy), 547 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [pab1it0/prometheus-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/pab1it0-prometheus-mcp-server.html): pab1it0/prometheus-mcp-server MCP server: health 95/100 (Healthy), 529 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [r-huijts/strava-mcp MCP server](https://mcp-status-directory.netlify.app/server/r-huijts-strava-mcp.html): r-huijts/strava-mcp MCP server: health 95/100 (Healthy), 512 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [jkawamoto/mcp-youtube-transcript MCP server](https://mcp-status-directory.netlify.app/server/jkawamoto-mcp-youtube-transcript.html): jkawamoto/mcp-youtube-transcript MCP server: health 95/100 (Healthy), 508 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [domdomegg/airtable-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/domdomegg-airtable-mcp-server.html): domdomegg/airtable-mcp-server MCP server: health 95/100 (Healthy), 456 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [shinpr/mcp-local-rag MCP server](https://mcp-status-directory.netlify.app/server/shinpr-mcp-local-rag.html): shinpr/mcp-local-rag MCP server: health 95/100 (Healthy), 440 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [ivnvxd/mcp-server-odoo MCP server](https://mcp-status-directory.netlify.app/server/ivnvxd-mcp-server-odoo.html): ivnvxd/mcp-server-odoo MCP server: health 95/100 (Healthy), 425 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [zhongweili/nanobanana-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/zhongweili-nanobanana-mcp-server.html): zhongweili/nanobanana-mcp-server MCP server: health 95/100 (Healthy), 419 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [Tiberriver256/mcp-server-azure-devops MCP server](https://mcp-status-directory.netlify.app/server/tiberriver256-mcp-server-azure-devops.html): Tiberriver256/mcp-server-azure-devops MCP server: health 95/100 (Healthy), 407 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [tableau/tableau-mcp MCP server](https://mcp-status-directory.netlify.app/server/tableau-tableau-mcp.html): tableau/tableau-mcp MCP server: health 95/100 (Healthy), 389 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [makeplane/plane-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/makeplane-plane-mcp-server.html): makeplane/plane-mcp-server MCP server: health 95/100 (Healthy), 382 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [mapbox/mcp-server MCP server](https://mcp-status-directory.netlify.app/server/mapbox-mcp-server.html): mapbox/mcp-server MCP server: health 95/100 (Healthy), 378 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [apache/doris-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/apache-doris-mcp-server.html): apache/doris-mcp-server MCP server: health 95/100 (Healthy), 361 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [bitwarden/mcp-server MCP server](https://mcp-status-directory.netlify.app/server/bitwarden-mcp-server.html): bitwarden/mcp-server MCP server: health 95/100 (Healthy), 350 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [gimp-mcp/gimp-mcp MCP server](https://mcp-status-directory.netlify.app/server/gimp-mcp-gimp-mcp.html): gimp-mcp/gimp-mcp MCP server: health 95/100 (Healthy), 347 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [postmanlabs/postman-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/postmanlabs-postman-mcp-server.html): postmanlabs/postman-mcp-server MCP server: health 95/100 (Healthy), 338 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [tinyfish-io/agentql-mcp MCP server](https://mcp-status-directory.netlify.app/server/tinyfish-io-agentql-mcp.html): tinyfish-io/agentql-mcp MCP server: health 95/100 (Healthy), 186 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [auth0/auth0-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/auth0-auth0-mcp-server.html): auth0/auth0-mcp-server MCP server: health 94/100 (Healthy), 126 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [pinecone-io/pinecone-mcp MCP server](https://mcp-status-directory.netlify.app/server/pinecone-io-pinecone-mcp.html): pinecone-io/pinecone-mcp MCP server: health 94/100 (Healthy), 73 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [BrowserMCP/mcp MCP server](https://mcp-status-directory.netlify.app/server/browsermcp-mcp.html): BrowserMCP/mcp MCP server: health 88/100 (Healthy), 7,485 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
+- [BrowserMCP/mcp MCP server](https://mcp-status-directory.netlify.app/server/browsermcp-mcp.html): BrowserMCP/mcp MCP server: health 88/100 (Healthy), 7,486 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [openags/paper-search-mcp MCP server](https://mcp-status-directory.netlify.app/server/openags-paper-search-mcp.html): openags/paper-search-mcp MCP server: health 87/100 (Healthy), 3,313 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [Jpisnice/shadcn-ui-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/jpisnice-shadcn-ui-mcp-server.html): Jpisnice/shadcn-ui-mcp-server MCP server: health 87/100 (Healthy), 3,122 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [MiniMax-AI/MiniMax-MCP MCP server](https://mcp-status-directory.netlify.app/server/minimax-ai-minimax-mcp.html): MiniMax-AI/MiniMax-MCP MCP server: health 86/100 (Healthy), 1,619 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [designcomputer/mysql_mcp_server MCP server](https://mcp-status-directory.netlify.app/server/designcomputer-mysql_mcp_server.html): designcomputer/mysql_mcp_server MCP server: health 86/100 (Healthy), 1,429 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
-- [upstash/context7 MCP server](https://mcp-status-directory.netlify.app/server/upstash-context7.html): upstash/context7 MCP server: health 80/100 (Healthy), 66,374 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [DeusData/codebase-memory-mcp MCP server](https://mcp-status-directory.netlify.app/server/deusdata-codebase-memory-mcp.html): DeusData/codebase-memory-mcp MCP server: health 79/100 (Healthy), 50,000 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [github/github-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/github-github-mcp-server.html): github/github-mcp-server MCP server: health 79/100 (Healthy), 35,262 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [xpzouying/xiaohongshu-mcp MCP server](https://mcp-status-directory.netlify.app/server/xpzouying-xiaohongshu-mcp.html): xpzouying/xiaohongshu-mcp MCP server: health 78/100 (Healthy), 17,705 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [googleapis/mcp-toolbox MCP server](https://mcp-status-directory.netlify.app/server/googleapis-mcp-toolbox.html): googleapis/mcp-toolbox MCP server: health 78/100 (Healthy), 17,236 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [upstash/context7 MCP server](https://mcp-status-directory.netlify.app/server/upstash-context7.html): upstash/context7 MCP server: health 80/100 (Healthy), 66,380 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [DeusData/codebase-memory-mcp MCP server](https://mcp-status-directory.netlify.app/server/deusdata-codebase-memory-mcp.html): DeusData/codebase-memory-mcp MCP server: health 79/100 (Healthy), 50,002 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [github/github-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/github-github-mcp-server.html): github/github-mcp-server MCP server: health 79/100 (Healthy), 35,264 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [xpzouying/xiaohongshu-mcp MCP server](https://mcp-status-directory.netlify.app/server/xpzouying-xiaohongshu-mcp.html): xpzouying/xiaohongshu-mcp MCP server: health 78/100 (Healthy), 17,706 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [googleapis/mcp-toolbox MCP server](https://mcp-status-directory.netlify.app/server/googleapis-mcp-toolbox.html): googleapis/mcp-toolbox MCP server: health 78/100 (Healthy), 17,237 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [CoplayDev/unity-mcp MCP server](https://mcp-status-directory.netlify.app/server/coplaydev-unity-mcp.html): CoplayDev/unity-mcp MCP server: health 78/100 (Healthy), 16,668 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [awslabs/mcp MCP server](https://mcp-status-directory.netlify.app/server/awslabs-mcp.html): awslabs/mcp MCP server: health 78/100 (Healthy), 10,024 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [awslabs/mcp MCP server](https://mcp-status-directory.netlify.app/server/awslabs-mcp.html): awslabs/mcp MCP server: health 78/100 (Healthy), 10,025 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [Gentleman-Programming/engram MCP server](https://mcp-status-directory.netlify.app/server/gentleman-programming-engram.html): Gentleman-Programming/engram MCP server: health 78/100 (Healthy), 8,561 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [bethington/ghidra-mcp MCP server](https://mcp-status-directory.netlify.app/server/bethington-ghidra-mcp.html): bethington/ghidra-mcp MCP server: health 78/100 (Healthy), 6,499 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [jgraph/drawio-mcp MCP server](https://mcp-status-directory.netlify.app/server/jgraph-drawio-mcp.html): jgraph/drawio-mcp MCP server: health 78/100 (Healthy), 5,981 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [clidey/whodb MCP server](https://mcp-status-directory.netlify.app/server/clidey-whodb.html): clidey/whodb MCP server: health 77/100 (Healthy), 5,083 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [IvanMurzak/Unity-MCP MCP server](https://mcp-status-directory.netlify.app/server/ivanmurzak-unity-mcp.html): IvanMurzak/Unity-MCP MCP server: health 77/100 (Healthy), 4,843 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [antvis/mcp-server-chart MCP server](https://mcp-status-directory.netlify.app/server/antvis-mcp-server-chart.html): antvis/mcp-server-chart MCP server: health 77/100 (Healthy), 4,442 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
-- [skyhook-io/radar MCP server](https://mcp-status-directory.netlify.app/server/skyhook-io-radar.html): skyhook-io/radar MCP server: health 77/100 (Healthy), 4,430 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [skyhook-io/radar MCP server](https://mcp-status-directory.netlify.app/server/skyhook-io-radar.html): skyhook-io/radar MCP server: health 77/100 (Healthy), 4,431 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [bytebase/dbhub MCP server](https://mcp-status-directory.netlify.app/server/bytebase-dbhub.html): bytebase/dbhub MCP server: health 77/100 (Healthy), 4,131 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [microsoft/mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-mcp.html): microsoft/mcp MCP server: health 77/100 (Healthy), 3,939 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [mixelpixx/KiCAD-MCP-Server MCP server](https://mcp-status-directory.netlify.app/server/mixelpixx-kicad-mcp-server.html): mixelpixx/KiCAD-MCP-Server MCP server: health 77/100 (Healthy), 3,933 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [mixelpixx/KiCAD-MCP-Server MCP server](https://mcp-status-directory.netlify.app/server/mixelpixx-kicad-mcp-server.html): mixelpixx/KiCAD-MCP-Server MCP server: health 77/100 (Healthy), 3,935 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [aws/agent-toolkit-for-aws MCP server](https://mcp-status-directory.netlify.app/server/aws-agent-toolkit-for-aws.html): aws/agent-toolkit-for-aws MCP server: health 77/100 (Healthy), 3,814 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [grafana/mcp-grafana MCP server](https://mcp-status-directory.netlify.app/server/grafana-mcp-grafana.html): grafana/mcp-grafana MCP server: health 77/100 (Healthy), 3,771 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [laravel/boost MCP server](https://mcp-status-directory.netlify.app/server/laravel-boost.html): laravel/boost MCP server: health 77/100 (Healthy), 3,705 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [software-mansion/argent MCP server](https://mcp-status-directory.netlify.app/server/software-mansion-argent.html): software-mansion/argent MCP server: health 77/100 (Healthy), 3,368 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [software-mansion/argent MCP server](https://mcp-status-directory.netlify.app/server/software-mansion-argent.html): software-mansion/argent MCP server: health 77/100 (Healthy), 3,369 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [coddingtonbear/obsidian-local-rest-api MCP server](https://mcp-status-directory.netlify.app/server/coddingtonbear-obsidian-local-rest-api.html): coddingtonbear/obsidian-local-rest-api MCP server: health 77/100 (Healthy), 3,291 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [zhizhuodemao/js-reverse-mcp MCP server](https://mcp-status-directory.netlify.app/server/zhizhuodemao-js-reverse-mcp.html): zhizhuodemao/js-reverse-mcp MCP server: health 77/100 (Healthy), 3,142 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [zinja-coder/jadx-ai-mcp MCP server](https://mcp-status-directory.netlify.app/server/zinja-coder-jadx-ai-mcp.html): zinja-coder/jadx-ai-mcp MCP server: health 77/100 (Healthy), 3,105 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [supabase/mcp MCP server](https://mcp-status-directory.netlify.app/server/supabase-mcp.html): supabase/mcp MCP server: health 77/100 (Healthy), 3,056 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [duty1g/x64dbg-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/duty1g-x64dbg-mcp-server.html): duty1g/x64dbg-mcp-server MCP server: health 77/100 (Healthy), 2,988 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [duty1g/x64dbg-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/duty1g-x64dbg-mcp-server.html): duty1g/x64dbg-mcp-server MCP server: health 77/100 (Healthy), 2,989 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [Joooook/12306-mcp MCP server](https://mcp-status-directory.netlify.app/server/joooook-12306-mcp.html): Joooook/12306-mcp MCP server: health 77/100 (Healthy), 2,565 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [0xMassi/webclaw MCP server](https://mcp-status-directory.netlify.app/server/0xmassi-webclaw.html): 0xMassi/webclaw MCP server: health 77/100 (Healthy), 2,485 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [containers/kubernetes-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/containers-kubernetes-mcp-server.html): containers/kubernetes-mcp-server MCP server: health 77/100 (Healthy), 2,322 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
@@ -326,17 +375,21 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [WordPress/mcp-adapter MCP server](https://mcp-status-directory.netlify.app/server/wordpress-mcp-adapter.html): WordPress/mcp-adapter MCP server: health 77/100 (Healthy), 1,965 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [matlab/matlab-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/matlab-matlab-mcp-server.html): matlab/matlab-mcp-server MCP server: health 77/100 (Healthy), 1,962 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [iwe-org/iwe MCP server](https://mcp-status-directory.netlify.app/server/iwe-org-iwe.html): iwe-org/iwe MCP server: health 77/100 (Healthy), 1,885 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [supermemoryai/supermemory-mcp MCP server](https://mcp-status-directory.netlify.app/server/supermemoryai-supermemory-mcp.html): supermemoryai/supermemory-mcp MCP server: health 76/100 (Healthy), 1,737 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [docker/mcp-gateway MCP server](https://mcp-status-directory.netlify.app/server/docker-mcp-gateway.html): docker/mcp-gateway MCP server: health 76/100 (Healthy), 1,671 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [datagouv/datagouv-mcp MCP server](https://mcp-status-directory.netlify.app/server/datagouv-datagouv-mcp.html): datagouv/datagouv-mcp MCP server: health 76/100 (Healthy), 1,647 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [Taxuspt/garmin_mcp MCP server](https://mcp-status-directory.netlify.app/server/taxuspt-garmin_mcp.html): Taxuspt/garmin_mcp MCP server: health 76/100 (Healthy), 1,642 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [nickclyde/duckduckgo-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/nickclyde-duckduckgo-mcp-server.html): nickclyde/duckduckgo-mcp-server MCP server: health 76/100 (Healthy), 1,605 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [qdrant/mcp-server-qdrant MCP server](https://mcp-status-directory.netlify.app/server/qdrant-mcp-server-qdrant.html): qdrant/mcp-server-qdrant MCP server: health 76/100 (Healthy), 1,587 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [hashicorp/terraform-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/hashicorp-terraform-mcp-server.html): hashicorp/terraform-mcp-server MCP server: health 76/100 (Healthy), 1,565 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [lgazo/drawio-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/lgazo-drawio-mcp-server.html): lgazo/drawio-mcp-server MCP server: health 76/100 (Healthy), 1,508 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [fastcrw/crw MCP server](https://mcp-status-directory.netlify.app/server/fastcrw-crw.html): fastcrw/crw MCP server: health 76/100 (Healthy), 1,378 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [fastcrw/crw MCP server](https://mcp-status-directory.netlify.app/server/fastcrw-crw.html): fastcrw/crw MCP server: health 76/100 (Healthy), 1,379 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [microsoft/powerbi-modeling-mcp MCP server](https://mcp-status-directory.netlify.app/server/microsoft-powerbi-modeling-mcp.html): microsoft/powerbi-modeling-mcp MCP server: health 76/100 (Healthy), 1,331 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [sirkirby/unifi-mcp MCP server](https://mcp-status-directory.netlify.app/server/sirkirby-unifi-mcp.html): sirkirby/unifi-mcp MCP server: health 76/100 (Healthy), 1,288 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [cloudflare/mcp MCP server](https://mcp-status-directory.netlify.app/server/cloudflare-mcp.html): cloudflare/mcp MCP server: health 76/100 (Healthy), 1,263 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [jingcheng-chen/rhinomcp MCP server](https://mcp-status-directory.netlify.app/server/jingcheng-chen-rhinomcp.html): jingcheng-chen/rhinomcp MCP server: health 76/100 (Healthy), 1,284 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [cloudflare/mcp MCP server](https://mcp-status-directory.netlify.app/server/cloudflare-mcp.html): cloudflare/mcp MCP server: health 76/100 (Healthy), 1,264 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [atlassian/atlassian-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/atlassian-atlassian-mcp-server.html): atlassian/atlassian-mcp-server MCP server: health 76/100 (Healthy), 1,215 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [ref-tools/ref-tools-mcp MCP server](https://mcp-status-directory.netlify.app/server/ref-tools-ref-tools-mcp.html): ref-tools/ref-tools-mcp MCP server: health 76/100 (Healthy), 1,191 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [TencentCloudBase/CloudBase-AI-Toolkit MCP server](https://mcp-status-directory.netlify.app/server/tencentcloudbase-cloudbase-ai-toolkit.html): TencentCloudBase/CloudBase-AI-Toolkit MCP server: health 76/100 (Healthy), 1,178 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [mongodb-js/mongodb-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/mongodb-js-mongodb-mcp-server.html): mongodb-js/mongodb-mcp-server MCP server: health 76/100 (Healthy), 1,171 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [ChiR24/Unreal_mcp MCP server](https://mcp-status-directory.netlify.app/server/chir24-unreal_mcp.html): ChiR24/Unreal_mcp MCP server: health 76/100 (Healthy), 1,100 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
@@ -345,27 +398,31 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [sbroenne/mcp-server-excel MCP server](https://mcp-status-directory.netlify.app/server/sbroenne-mcp-server-excel.html): sbroenne/mcp-server-excel MCP server: health 76/100 (Healthy), 992 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [jina-ai/MCP MCP server](https://mcp-status-directory.netlify.app/server/jina-ai-mcp.html): jina-ai/MCP MCP server: health 76/100 (Healthy), 938 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [mihai-dinculescu/tapo MCP server](https://mcp-status-directory.netlify.app/server/mihai-dinculescu-tapo.html): mihai-dinculescu/tapo MCP server: health 76/100 (Healthy), 891 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [puran-water/autocad-mcp MCP server](https://mcp-status-directory.netlify.app/server/puran-water-autocad-mcp.html): puran-water/autocad-mcp MCP server: health 76/100 (Healthy), 760 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [eat-pray-ai/yutu MCP server](https://mcp-status-directory.netlify.app/server/eat-pray-ai-yutu.html): eat-pray-ai/yutu MCP server: health 76/100 (Healthy), 748 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [puran-water/autocad-mcp MCP server](https://mcp-status-directory.netlify.app/server/puran-water-autocad-mcp.html): puran-water/autocad-mcp MCP server: health 76/100 (Healthy), 761 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [eat-pray-ai/yutu MCP server](https://mcp-status-directory.netlify.app/server/eat-pray-ai-yutu.html): eat-pray-ai/yutu MCP server: health 76/100 (Healthy), 749 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [elastic/mcp-server-elasticsearch MCP server](https://mcp-status-directory.netlify.app/server/elastic-mcp-server-elasticsearch.html): elastic/mcp-server-elasticsearch MCP server: health 76/100 (Healthy), 744 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [SonarSource/sonarqube-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/sonarsource-sonarqube-mcp-server.html): SonarSource/sonarqube-mcp-server MCP server: health 76/100 (Healthy), 702 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
-- [jfarcand/mirroir-mcp MCP server](https://mcp-status-directory.netlify.app/server/jfarcand-mirroir-mcp.html): jfarcand/mirroir-mcp MCP server: health 75/100 (Healthy), 546 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [jfarcand/mirroir-mcp MCP server](https://mcp-status-directory.netlify.app/server/jfarcand-mirroir-mcp.html): jfarcand/mirroir-mcp MCP server: health 75/100 (Healthy), 547 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [marcelmarais/spotify-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/marcelmarais-spotify-mcp-server.html): marcelmarais/spotify-mcp-server MCP server: health 75/100 (Healthy), 539 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [intuit/quickbooks-online-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/intuit-quickbooks-online-mcp-server.html): intuit/quickbooks-online-mcp-server MCP server: health 75/100 (Healthy), 473 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [mondaycom/mcp MCP server](https://mcp-status-directory.netlify.app/server/mondaycom-mcp.html): mondaycom/mcp MCP server: health 75/100 (Healthy), 440 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [radareorg/radare2-mcp MCP server](https://mcp-status-directory.netlify.app/server/radareorg-radare2-mcp.html): radareorg/radare2-mcp MCP server: health 75/100 (Healthy), 397 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [spences10/mcp-omnisearch MCP server](https://mcp-status-directory.netlify.app/server/spences10-mcp-omnisearch.html): spences10/mcp-omnisearch MCP server: health 75/100 (Healthy), 361 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [hypothesi/mcp-server-tauri MCP server](https://mcp-status-directory.netlify.app/server/hypothesi-mcp-server-tauri.html): hypothesi/mcp-server-tauri MCP server: health 75/100 (Healthy), 342 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
+- [huggingface/hf-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/huggingface-hf-mcp-server.html): huggingface/hf-mcp-server MCP server: health 75/100 (Healthy), 330 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [apollographql/apollo-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/apollographql-apollo-mcp-server.html): apollographql/apollo-mcp-server MCP server: health 75/100 (Healthy), 323 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [neo4j/mcp MCP server](https://mcp-status-directory.netlify.app/server/neo4j-mcp.html): neo4j/mcp MCP server: health 75/100 (Healthy), 310 GitHub stars, last push ≤30d, not archived. Checked 2026-12-14.
 - [tadata-org/fastapi_mcp MCP server](https://mcp-status-directory.netlify.app/server/tadata-org-fastapi_mcp.html): tadata-org/fastapi_mcp MCP server: health 73/100 (Stale), 12,036 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
 - [executeautomation/mcp-playwright MCP server](https://mcp-status-directory.netlify.app/server/executeautomation-mcp-playwright.html): executeautomation/mcp-playwright MCP server: health 73/100 (Stale), 5,684 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
-- [cjo4m06/mcp-shrimp-task-manager MCP server](https://mcp-status-directory.netlify.app/server/cjo4m06-mcp-shrimp-task-manager.html): cjo4m06/mcp-shrimp-task-manager MCP server: health 72/100 (Stale), 2,158 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
+- [cjo4m06/mcp-shrimp-task-manager MCP server](https://mcp-status-directory.netlify.app/server/cjo4m06-mcp-shrimp-task-manager.html): cjo4m06/mcp-shrimp-task-manager MCP server: health 72/100 (Stale), 2,157 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
 - [leonardsellem/n8n-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/leonardsellem-n8n-mcp-server.html): leonardsellem/n8n-mcp-server MCP server: health 71/100 (Stale), 1,627 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
 - [chroma-core/chroma-mcp MCP server](https://mcp-status-directory.netlify.app/server/chroma-core-chroma-mcp.html): chroma-core/chroma-mcp MCP server: health 71/100 (Stale), 605 GitHub stars, last push >1 year, not archived. Checked 2026-12-14.
 - [LaurieWired/GhidraMCP MCP server](https://mcp-status-directory.netlify.app/server/lauriewired-ghidramcp.html): LaurieWired/GhidraMCP MCP server: health 68/100 (Stale), 12,261 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [AgentDeskAI/browser-tools-mcp MCP server](https://mcp-status-directory.netlify.app/server/agentdeskai-browser-tools-mcp.html): AgentDeskAI/browser-tools-mcp MCP server: health 68/100 (Stale), 7,347 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [cloudflare/mcp-server-cloudflare MCP server](https://mcp-status-directory.netlify.app/server/cloudflare-mcp-server-cloudflare.html): cloudflare/mcp-server-cloudflare MCP server: health 67/100 (Stale), 4,532 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
-- [6551Team/opennews-mcp MCP server](https://mcp-status-directory.netlify.app/server/6551team-opennews-mcp.html): 6551Team/opennews-mcp MCP server: health 67/100 (Stale), 2,450 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
 - [mukul975/cve-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/mukul975-cve-mcp-server.html): mukul975/cve-mcp-server MCP server: health 67/100 (Stale), 1,816 GitHub stars, last push 30–90d, not archived. Checked 2026-12-14.
-- [0x4m4/hexstrike-ai MCP server](https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html): 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,462 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
-- [hangwin/mcp-chrome MCP server](https://mcp-status-directory.netlify.app/server/hangwin-mcp-chrome.html): hangwin/mcp-chrome MCP server: health 58/100 (Stale), 12,585 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
+- [0x4m4/hexstrike-ai MCP server](https://mcp-status-directory.netlify.app/server/0x4m4-hexstrike-ai.html): 0x4m4/hexstrike-ai MCP server: health 58/100 (Stale), 14,463 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
+- [hangwin/mcp-chrome MCP server](https://mcp-status-directory.netlify.app/server/hangwin-mcp-chrome.html): hangwin/mcp-chrome MCP server: health 58/100 (Stale), 12,584 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [idosal/git-mcp MCP server](https://mcp-status-directory.netlify.app/server/idosal-git-mcp.html): idosal/git-mcp MCP server: health 58/100 (Stale), 8,560 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [grab/cursor-talk-to-figma-mcp MCP server](https://mcp-status-directory.netlify.app/server/grab-cursor-talk-to-figma-mcp.html): grab/cursor-talk-to-figma-mcp MCP server: health 58/100 (Stale), 7,165 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [Coding-Solo/godot-mcp MCP server](https://mcp-status-directory.netlify.app/server/coding-solo-godot-mcp.html): Coding-Solo/godot-mcp MCP server: health 58/100 (Stale), 7,056 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
@@ -373,6 +430,7 @@ Last full check: 2026-12-14T07:55:05Z. 213 servers: 180 Healthy, 28 Stale, 5 Arc
 - [google/mcp MCP server](https://mcp-status-directory.netlify.app/server/google-mcp.html): google/mcp MCP server: health 57/100 (Stale), 4,773 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [MarkusPfundstein/mcp-obsidian MCP server](https://mcp-status-directory.netlify.app/server/markuspfundstein-mcp-obsidian.html): MarkusPfundstein/mcp-obsidian MCP server: health 57/100 (Stale), 4,583 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [Pimzino/spec-workflow-mcp MCP server](https://mcp-status-directory.netlify.app/server/pimzino-spec-workflow-mcp.html): Pimzino/spec-workflow-mcp MCP server: health 57/100 (Stale), 4,302 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
+- [6551Team/opennews-mcp MCP server](https://mcp-status-directory.netlify.app/server/6551team-opennews-mcp.html): 6551Team/opennews-mcp MCP server: health 57/100 (Stale), 2,450 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [louislva/claude-peers-mcp MCP server](https://mcp-status-directory.netlify.app/server/louislva-claude-peers-mcp.html): louislva/claude-peers-mcp MCP server: health 57/100 (Stale), 2,210 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [korotovsky/slack-mcp-server MCP server](https://mcp-status-directory.netlify.app/server/korotovsky-slack-mcp-server.html): korotovsky/slack-mcp-server MCP server: health 57/100 (Stale), 1,928 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
 - [isaacphi/mcp-language-server MCP server](https://mcp-status-directory.netlify.app/server/isaacphi-mcp-language-server.html): isaacphi/mcp-language-server MCP server: health 56/100 (Stale), 1,628 GitHub stars, last push 90–365d, not archived. Checked 2026-12-14.
