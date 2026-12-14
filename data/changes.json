@@ -1,5 +1,25 @@
 [
  {
+  "checked_at": "2026-12-14T07:55:05Z",
+  "counts": {
+   "Healthy": 180,
+   "Stale": 28,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 128,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "cyanheads/obsidian-mcp-server: score 86 \u2192 96",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "BrowserMCP/mcp: score 98 \u2192 88",
+   "executeautomation/mcp-playwright: Healthy \u2192 Stale (78 \u2192 73)"
+  ]
+ },
+ {
   "checked_at": "2026-12-13T07:56:54Z",
   "counts": {
    "Healthy": 181,
@@ -1057,20 +1077,6 @@
    "MicrosoftDocs/mcp: added to directory (search) \u2014 Healthy 77, 1,951\u2605",
    "mongodb-js/mongodb-mcp-server: added to directory (databases) \u2014 Healthy 76, 1,144\u2605",
    "atlassian/atlassian-mcp-server: added to directory (productivity) \u2014 Healthy 76, 1,106\u2605"
-  ]
- },
- {
-  "checked_at": "2026-10-19T07:55:49Z",
-  "counts": {
-   "Healthy": 44,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 36,
-  "api_errors": 0,
-  "changes": [
-   "anysearch-ai/anysearch-mcp-server: Healthy \u2192 Stale (77 \u2192 67)"
   ]
  }
 ]
