@@ -1,5 +1,24 @@
 [
  {
+  "checked_at": "2026-12-15T07:57:21Z",
+  "counts": {
+   "Healthy": 200,
+   "Stale": 28,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 139,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "motherduckdb/mcp-server-motherduck: score 95 \u2192 85",
+   "pab1it0/prometheus-mcp-server: score 95 \u2192 85"
+  ]
+ },
+ {
   "checked_at": "2026-12-14T08:58:21Z",
   "counts": {
    "Healthy": 200,
@@ -1069,20 +1088,6 @@
   "api_errors": 0,
   "changes": [
    "jamubc/gemini-mcp-tool: score 87 \u2192 77"
-  ]
- },
- {
-  "checked_at": "2026-10-20T07:53:55Z",
-  "counts": {
-   "Healthy": 64,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": [
-   "browserbase/mcp-server-browserbase: score 67 \u2192 57"
   ]
  }
 ]
