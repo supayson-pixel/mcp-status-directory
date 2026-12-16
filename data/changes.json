@@ -1,5 +1,26 @@
 [
  {
+  "checked_at": "2026-12-16T07:52:01Z",
+  "counts": {
+   "Healthy": 201,
+   "Stale": 27,
+   "Archived": 5,
+   "Broken": 0
+  },
+  "packages_verified": 139,
+  "api_errors": 0,
+  "changes": [
+   "openclaw/Peekaboo: score 97 \u2192 98",
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "jamubc/gemini-mcp-tool: score 97 \u2192 87",
+   "google/mcp: Stale \u2192 Healthy (57 \u2192 77)",
+   "jfarcand/mirroir-mcp: score 75 \u2192 76"
+  ]
+ },
+ {
   "checked_at": "2026-12-15T07:57:21Z",
   "counts": {
    "Healthy": 200,
@@ -1074,20 +1095,6 @@
   "api_errors": 0,
   "changes": [
    "makenotion/notion-mcp-server: score 97 \u2192 87"
-  ]
- },
- {
-  "checked_at": "2026-10-21T07:51:25Z",
-  "counts": {
-   "Healthy": 64,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": [
-   "jamubc/gemini-mcp-tool: score 87 \u2192 77"
   ]
  }
 ]
