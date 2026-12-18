@@ -1,5 +1,26 @@
 [
  {
+  "checked_at": "2026-12-18T07:52:37Z",
+  "counts": {
+   "Healthy": 200,
+   "Stale": 27,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 139,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "tugcantopaloglu/godot-mcp: score 95 \u2192 96",
+   "xpzouying/xiaohongshu-mcp: score 78 \u2192 79",
+   "docker/mcp-gateway: newly archived on GitHub",
+   "docker/mcp-gateway: Healthy \u2192 Archived (76 \u2192 56)"
+  ]
+ },
+ {
   "checked_at": "2026-12-17T08:00:53Z",
   "counts": {
    "Healthy": 201,
@@ -1087,19 +1108,5 @@
   "packages_verified": 48,
   "api_errors": 0,
   "changes": []
- },
- {
-  "checked_at": "2026-10-23T08:00:41Z",
-  "counts": {
-   "Healthy": 64,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": [
-   "joshuayoes/ios-simulator-mcp: score 87 \u2192 97"
-  ]
  }
 ]
