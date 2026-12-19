@@ -1,5 +1,25 @@
 [
  {
+  "checked_at": "2026-12-19T07:59:46Z",
+  "counts": {
+   "Healthy": 201,
+   "Stale": 26,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 139,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "anyproto/anytype-mcp: score 95 \u2192 96",
+   "a-bonus/google-docs-mcp: score 96 \u2192 86",
+   "cloudflare/mcp-server-cloudflare: Stale \u2192 Healthy (67 \u2192 77)"
+  ]
+ },
+ {
   "checked_at": "2026-12-18T07:52:37Z",
   "counts": {
    "Healthy": 200,
@@ -1096,17 +1116,5 @@
    "benborla/mcp-server-mysql: score 87 \u2192 77",
    "grab/cursor-talk-to-figma-mcp: score 68 \u2192 58"
   ]
- },
- {
-  "checked_at": "2026-10-24T07:55:02Z",
-  "counts": {
-   "Healthy": 64,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": []
  }
 ]
