@@ -69,7 +69,12 @@ COMP=[("playwright-mcp-vs-chrome-devtools-mcp-vs-browser-tools-mcp",["microsoft/
 ("agentql-mcp-vs-firecrawl-mcp-vs-apify-mcp",["tinyfish-io/agentql-mcp","firecrawl/firecrawl-mcp-server","apify/apify-mcp-server"]),
 ("godot-mcp-servers-comparison",["hi-godot/godot-ai","Coding-Solo/godot-mcp","tugcantopaloglu/godot-mcp"]),
 ("youtube-transcript-mcp-comparison",["jkawamoto/mcp-youtube-transcript","kimtaeyoon83/mcp-server-youtube-transcript"]),
-("azure-devops-mcp-vs-mcp-server-azure-devops",["microsoft/azure-devops-mcp","Tiberriver256/mcp-server-azure-devops"])]
+("azure-devops-mcp-vs-mcp-server-azure-devops",["microsoft/azure-devops-mcp","Tiberriver256/mcp-server-azure-devops"]),
+("mcp-gateway-comparison",["IBM/mcp-context-forge","microsoft/mcp-gateway"]),
+("mcp-proxy-and-remote-bridges-comparison",["open-webui/mcpo","sparfenyuk/mcp-proxy","punkpeye/mcp-remote"]),
+("blender-mcp-comparison",["ahujasid/mcp-for-blender","EL4CTEO/rust-blender-mcp"]),
+("unity-mcp-servers-comparison",["CoplayDev/unity-mcp","IvanMurzak/Unity-MCP","CoderGamester/mcp-unity"]),
+("zotero-mcp-comparison",["54yyyu/zotero-mcp","cookjohn/zotero-mcp"])]
 BY={s["repo"]:s for s in srv}
 for cs,rs in COMP:
     ss=[BY[r] for r in rs]; assert len({s["category"] for s in ss})==1
@@ -77,7 +82,8 @@ for cs,rs in COMP:
     tie=[s for s in ss if s["score"]==w["score"]]
     verdict=("Tie on health score: "+" and ".join(s["repo"] for s in tie) if len(tie)>1 else f'{w["repo"]} has the highest health score') + f' ({w["score"]}/100) as of {CD}.'
     t=f'{nm}: MCP server comparison (health, stars, maintenance)'
-    h=head(t,H.escape(f"Side-by-side {nm} comparison from dated checks. {verdict}"),path)
+    cld={"@context":"https://schema.org","@type":"ItemList","name":f"{nm} MCP server comparison","description":verdict,"itemListElement":[{"@type":"ListItem","position":i+1,"name":s["repo"],"url":f"{S}/server/{slug(s['repo'])}.html"} for i,s in enumerate(sorted(ss,key=lambda x:(-x["score"],-x["stars"])))]}
+    h=head(t,H.escape(f"Side-by-side {nm} comparison from dated checks. {verdict}"),path,'<script type="application/ld+json">'+json.dumps(cld)+'</script>')
     h+=f'<p class="mut"><a href="/">MCP Status</a> › <a href="/category/{ss[0]["category"]}.html">{CN[ss[0]["category"]]}</a> › Compare</p><h1>{nm}</h1><p class="lead"><b>Verdict:</b> {verdict} Data checked {CHECKED}.</p>\n'
     rows=[("Health score",lambda s:badge(s)),("Stars",lambda s:f'{s["stars"]:,}'),("Last push",lambda s:PL[s["push"]]),("Archived",lambda s:"yes" if s["archived"] else "no"),("Package",lambda s:H.escape(s["package"]) if s["package"] else "unchecked"),("Verified install snippet",lambda s:"yes" if s["repo"] in INST else "no"),("Rank (of %d)"%len(srv),lambda s:f'#{s["rank"]}')]
     h+='<table><thead><tr><th></th>'+"".join(f'<th><a href="/server/{slug(s["repo"])}.html">{s["repo"]}</a></th>' for s in ss)+'</tr></thead><tbody>'+"".join(f'<tr><td>{a}</td>'+"".join(f'<td>{f(s)}</td>' for s in ss)+'</tr>' for a,f in rows)+'</tbody></table>\n'
@@ -96,10 +102,10 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Excel",["haris-musa/excel-mcp-server","sbroenne/mcp-server-excel"]),
 ("PDF and document conversion",["docling-project/docling-mcp","zcaceres/markdownify-mcp"]),
 ("Diagrams (draw.io, Excalidraw, charts)",["jgraph/drawio-mcp","lgazo/drawio-mcp-server","excalidraw/excalidraw-mcp","yctimlin/mcp_excalidraw","antvis/mcp-server-chart"]),
-("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg","vmoranv/jshookmcp","radareorg/radare2-mcp"]),
+("Reverse engineering (IDA Pro, Ghidra, JADX, x64dbg)",["mrexodia/ida-pro-mcp","HexRaysSA/ida-mcp","LaurieWired/GhidraMCP","bethington/ghidra-mcp","cyberkaida/reverse-engineering-assistant","zinja-coder/jadx-ai-mcp","duty1g/x64dbg-mcp-server","svnscha/mcp-windbg","vmoranv/jshookmcp","radareorg/radare2-mcp","blacktop/ida-mcp-rs"]),
 ("Code search and retrieval",["jgravelle/jcodemunch-mcp","oraios/serena","CodeGraphContext/CodeGraphContext","DeusData/codebase-memory-mcp","MinishLab/semble","vitali87/code-graph-rag","zilliztech/claude-context"]),
 ("Code quality (SonarQube)",["SonarSource/sonarqube-mcp-server"]),("NixOS",["utensils/mcp-nixos"]),
-("Unreal Engine",["chongdashu/unreal-mcp","ChiR24/Unreal_mcp"]),("Unity",["CoplayDev/unity-mcp","IvanMurzak/Unity-MCP"]),
+("Unreal Engine",["chongdashu/unreal-mcp","ChiR24/Unreal_mcp"]),("Unity",["CoplayDev/unity-mcp","IvanMurzak/Unity-MCP","CoderGamester/mcp-unity"]),
 ("Robotics (ROS)",["robotmcp/ros-mcp-server"]),
 ("Private web search",["ihor-sokoliuk/mcp-searxng","nickclyde/duckduckgo-mcp-server","brave/brave-search-mcp-server","KnockOutEZ/wigolo","kagisearch/kagimcp"]),
 ("Reddit",["karanb192/reddit-mcp-buddy"]),
@@ -114,8 +120,8 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Maps and geocoding",["mapbox/mcp-server"]),
 ("Flight search",["punitarani/fli"]),
 ("SEC filings and financial data",["dgunning/edgartools","akfamily/aktools","financial-datasets/mcp-server"]),
-("Self-hosted infrastructure (Coolify, Proxmox, SSH, UniFi)",["StuMason/coolify-mcp","RekklesNA/ProxmoxMCP-Plus","bvisible/mcp-ssh-manager","tufantunc/ssh-mcp","sirkirby/unifi-mcp"]),
-("Kubernetes",["Flux159/mcp-server-kubernetes","containers/kubernetes-mcp-server","skyhook-io/radar"]),
+("Self-hosted infrastructure (Coolify, Proxmox, SSH, UniFi)",["StuMason/coolify-mcp","RekklesNA/ProxmoxMCP-Plus","bvisible/mcp-ssh-manager","tufantunc/ssh-mcp","sirkirby/unifi-mcp","classfang/ssh-mcp-server"]),
+("Kubernetes",["Flux159/mcp-server-kubernetes","containers/kubernetes-mcp-server","skyhook-io/radar","rohitg00/kubectl-mcp-server"]),
 ("Mobile app automation (iOS, Android)",["mobile-next/mobile-mcp","callstack/agent-device","software-mansion/argent","joshuayoes/ios-simulator-mcp","CursorTouch/Android-MCP","jfarcand/mirroir-mcp"]),
 ("Smart home",["homeassistant-ai/ha-mcp","mihai-dinculescu/tapo"]),
 ("Jira and Confluence",["sooperset/mcp-atlassian","atlassian/atlassian-mcp-server"]),
@@ -140,14 +146,14 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("ComfyUI image generation",["artokun/comfyui-mcp"]),
 ("Google Docs and Sheets",["a-bonus/google-docs-mcp","taylorwilsdon/google_workspace_mcp"]),
 ("Persistent memory for coding agents",["Gentleman-Programming/engram","doobidoo/mcp-memory-service","DeusData/codebase-memory-mcp","basicmachines-co/basic-memory","supermemoryai/supermemory-mcp"]),
-("Library and repo documentation lookup (DeepWiki, Context7)",["upstash/context7","regenrek/deepwiki-mcp","ref-tools/ref-tools-mcp"]),
+("Library and repo documentation lookup (DeepWiki, Context7)",["upstash/context7","regenrek/deepwiki-mcp","ref-tools/ref-tools-mcp","NSHipster/sosumi.ai"]),
 ("Project management (Plane)",["makeplane/plane-mcp-server"]),
 ("Vector databases (Pinecone, Chroma, Qdrant)",["pinecone-io/pinecone-mcp","chroma-core/chroma-mcp","qdrant/mcp-server-qdrant"]),
 ("Graph databases (Neo4j)",["neo4j/mcp"]),
 ("Elasticsearch",["elastic/mcp-server-elasticsearch"]),
 ("Error monitoring (Sentry)",["getsentry/toolkit"]),
 ("Sending email (Resend)",["resend/resend-mcp"]),
-("Academic paper search (arXiv, PubMed, Semantic Scholar)",["openags/paper-search-mcp","blazickjp/arxiv-mcp-server"]),
+("Academic paper search (arXiv, PubMed, Semantic Scholar)",["openags/paper-search-mcp","blazickjp/arxiv-mcp-server","genomoncology/biomcp"]),
 ("Local RAG over your own documents",["shinpr/mcp-local-rag","coleam00/mcp-crawl4ai-rag"]),
 ("AI image generation (Gemini Nano Banana, ComfyUI)",["zhongweili/nanobanana-mcp-server","artokun/comfyui-mcp"]),
 ("Structured web data extraction (AgentQL, Firecrawl, Apify)",["tinyfish-io/agentql-mcp","firecrawl/firecrawl-mcp-server","apify/apify-mcp-server"]),
@@ -169,8 +175,20 @@ BEST=[("MySQL",["benborla/mcp-server-mysql","designcomputer/mysql_mcp_server","g
 ("Multi-engine web search (Tavily, Brave, Kagi, Perplexity in one server)",["spences10/mcp-omnisearch","tavily-ai/tavily-mcp","brave/brave-search-mcp-server","kagisearch/kagimcp"]),
 ("Anytype",["anyproto/anytype-mcp"]),
 ("Image editing (GIMP, Photoshop)",["gimp-mcp/gimp-mcp","alisaitteke/photoshop-mcp"]),
-("3D modeling (Blender, Rhino)",["ahujasid/mcp-for-blender","jingcheng-chen/rhinomcp"]),
-("ERP (Odoo)",["ivnvxd/mcp-server-odoo"])]
+("3D modeling (Blender, Rhino)",["ahujasid/mcp-for-blender","EL4CTEO/rust-blender-mcp","jingcheng-chen/rhinomcp"]),
+("ERP (Odoo)",["ivnvxd/mcp-server-odoo"]),
+("MCP gateways and proxies (IBM, Microsoft, Docker)",["IBM/mcp-context-forge","microsoft/mcp-gateway","docker/mcp-gateway"]),
+("MCP-to-OpenAPI and stdio-to-HTTP bridges",["open-webui/mcpo","sparfenyuk/mcp-proxy","punkpeye/mcp-remote"]),
+("Local filesystem access",["openai/mcpfs"]),
+("Google Cloud (gcloud, Cloud Run)",["googleapis/gcloud-mcp","GoogleCloudPlatform/cloud-run-mcp"]),
+("Google Ads",["googleads/google-ads-mcp"]),
+("Google Calendar",["nspady/google-calendar-mcp","taylorwilsdon/google_workspace_mcp"]),
+("Zotero reference management",["54yyyu/zotero-mcp","cookjohn/zotero-mcp"]),
+("Anki flashcards",["ankimcp/anki-mcp-server"]),
+("Apple Developer documentation",["NSHipster/sosumi.ai"]),
+("Biomedical and clinical research (PubMed, ClinicalTrials)",["genomoncology/biomcp"]),
+("WordPress and Elementor",["msrbuilds/elementor-mcp"]),
+("Pixel art (Aseprite)",["diivi/aseprite-mcp"])]
 bq=[];bh=""; bl=""
 for tool,rs in BEST:
     ss=sorted([BY[r] for r in rs if r in BY],key=lambda s:(s["label"] in ("Archived","Broken"),-s["score"],-s["stars"]))

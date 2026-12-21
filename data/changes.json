@@ -1,5 +1,42 @@
 [
  {
+  "checked_at": "2026-12-21T08:55:36Z",
+  "counts": {
+   "Healthy": 219,
+   "Stale": 28,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 151,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "IBM/mcp-context-forge: added to directory (cloud) \u2014 Healthy 97, 5,046\u2605",
+   "open-webui/mcpo: added to directory (devtools) \u2014 Healthy 97, 4,449\u2605",
+   "sparfenyuk/mcp-proxy: added to directory (devtools) \u2014 Healthy 97, 2,866\u2605",
+   "punkpeye/mcp-remote: added to directory (devtools) \u2014 Healthy 96, 1,711\u2605",
+   "googleads/google-ads-mcp: added to directory (productivity) \u2014 Healthy 96, 1,332\u2605",
+   "diivi/aseprite-mcp: added to directory (other) \u2014 Healthy 96, 1,237\u2605",
+   "nspady/google-calendar-mcp: added to directory (productivity) \u2014 Healthy 96, 1,225\u2605",
+   "rohitg00/kubectl-mcp-server: added to directory (cloud) \u2014 Healthy 96, 979\u2605",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "ankimcp/anki-mcp-server: added to directory (productivity) \u2014 Healthy 96, 620\u2605",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "NSHipster/sosumi.ai: added to directory (devtools) \u2014 Healthy 95, 506\u2605",
+   "classfang/ssh-mcp-server: added to directory (cloud) \u2014 Healthy 86, 1,159\u2605",
+   "genomoncology/biomcp: added to directory (search) \u2014 Healthy 86, 701\u2605",
+   "openai/mcpfs: added to directory (files) \u2014 Healthy 77, 4,154\u2605",
+   "EL4CTEO/rust-blender-mcp: added to directory (other) \u2014 Healthy 76, 1,671\u2605",
+   "cookjohn/zotero-mcp: added to directory (productivity) \u2014 Healthy 76, 1,314\u2605",
+   "microsoft/mcp-gateway: added to directory (cloud) \u2014 Healthy 76, 946\u2605",
+   "blacktop/ida-mcp-rs: added to directory (devtools) \u2014 Healthy 76, 927\u2605",
+   "msrbuilds/elementor-mcp: added to directory (productivity) \u2014 Healthy 76, 783\u2605",
+   "CoderGamester/mcp-unity: added to directory (other) \u2014 Stale 67, 2,023\u2605",
+   "googleapis/gcloud-mcp: added to directory (cloud) \u2014 Stale 66, 971\u2605"
+  ]
+ },
+ {
   "checked_at": "2026-12-21T07:54:11Z",
   "counts": {
    "Healthy": 201,
@@ -1099,18 +1136,6 @@
  },
  {
   "checked_at": "2026-10-31T07:54:50Z",
-  "counts": {
-   "Healthy": 65,
-   "Stale": 23,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": []
- },
- {
-  "checked_at": "2026-10-30T08:00:09Z",
   "counts": {
    "Healthy": 65,
    "Stale": 23,

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-21T07:54:11Z",
+ "checked_at": "2026-12-21T08:55:36Z",
  "site": "https://mcp-status-directory.netlify.app",
  "scoring": "repo 25 + not archived 20 + push(<=30d 25,<=90d 15,<=365d 5) + verified package 20 + round(10*log10(stars)/5)",
  "push_note": "push bucket from the GitHub API pushed_at timestamp at check time",
@@ -8,9 +8,9 @@
    "repo": "ChromeDevTools/chrome-devtools-mcp",
    "category": "browser",
    "exists": true,
-   "stars": 64026,
+   "stars": 64030,
    "archived": false,
-   "pushed_at": "2026-12-18T13:00:55Z",
+   "pushed_at": "2026-12-21T08:26:00Z",
    "push": "<=30d",
    "package": "npm:chrome-devtools-mcp@1.17.0",
    "package_source": "re-resolved",
@@ -22,7 +22,7 @@
    "repo": "microsoft/playwright-mcp",
    "category": "browser",
    "exists": true,
-   "stars": 41286,
+   "stars": 41288,
    "archived": false,
    "pushed_at": "2026-12-17T23:28:40Z",
    "push": "<=30d",
@@ -36,7 +36,7 @@
    "repo": "ahujasid/mcp-for-blender",
    "category": "other",
    "exists": true,
-   "stars": 40385,
+   "stars": 40401,
    "archived": false,
    "pushed_at": "2026-12-16T09:56:15Z",
    "push": "<=30d",
@@ -65,7 +65,7 @@
    "repo": "czlonkowski/n8n-mcp",
    "category": "productivity",
    "exists": true,
-   "stars": 23435,
+   "stars": 23436,
    "archived": false,
    "pushed_at": "2026-12-17T13:26:49Z",
    "push": "<=30d",
@@ -79,7 +79,7 @@
    "repo": "apify/apify-mcp-server",
    "category": "browser",
    "exists": true,
-   "stars": 21792,
+   "stars": 21798,
    "archived": false,
    "pushed_at": "2026-12-21T07:45:40Z",
    "push": "<=30d",
@@ -93,7 +93,7 @@
    "repo": "GLips/Figma-Context-MCP",
    "category": "devtools",
    "exists": true,
-   "stars": 16465,
+   "stars": 16466,
    "archived": false,
    "pushed_at": "2026-12-20T06:26:13Z",
    "push": "<=30d",
@@ -107,7 +107,7 @@
    "repo": "mrexodia/ida-pro-mcp",
    "category": "devtools",
    "exists": true,
-   "stars": 13828,
+   "stars": 13829,
    "archived": false,
    "pushed_at": "2026-12-02T01:21:22Z",
    "push": "<=30d",
@@ -166,7 +166,7 @@
    "exists": true,
    "stars": 11489,
    "archived": false,
-   "pushed_at": "2026-12-17T21:22:52Z",
+   "pushed_at": "2026-12-21T08:41:02Z",
    "push": "<=30d",
    "package": "npm:@mobilenext/mobile-mcp@1.0.23",
    "package_source": "re-resolved",
@@ -195,7 +195,7 @@
    "exists": true,
    "stars": 8511,
    "archived": false,
-   "pushed_at": "2026-12-21T05:38:02Z",
+   "pushed_at": "2026-12-21T08:21:04Z",
    "push": "<=30d",
    "package": "pypi:ha-mcp@9.5.0",
    "package_source": "re-resolved",
@@ -207,7 +207,7 @@
    "repo": "firecrawl/firecrawl-mcp-server",
    "category": "browser",
    "exists": true,
-   "stars": 8118,
+   "stars": 8120,
    "archived": false,
    "pushed_at": "2026-12-20T23:25:58Z",
    "push": "<=30d",
@@ -294,7 +294,7 @@
    "category": "productivity",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 6504,
+   "stars": 6505,
    "archived": false,
    "pushed_at": "2026-12-12T22:56:52Z",
    "push": "<=30d",
@@ -324,9 +324,9 @@
    "category": "devtools",
    "added": "2026-11-16",
    "exists": true,
-   "stars": 5830,
+   "stars": 5831,
    "archived": false,
-   "pushed_at": "2026-12-21T07:45:00Z",
+   "pushed_at": "2026-12-21T08:54:07Z",
    "push": "<=30d",
    "package": "npm:agent-device@0.22.7",
    "package_source": "re-resolved",
@@ -356,7 +356,7 @@
    "exists": true,
    "stars": 5648,
    "archived": false,
-   "pushed_at": "2026-12-21T07:53:16Z",
+   "pushed_at": "2026-12-21T08:53:22Z",
    "push": "<=30d",
    "package": "npm:@steipete/peekaboo@4.9.12",
    "package_source": "re-resolved",
@@ -371,7 +371,7 @@
    "exists": true,
    "stars": 5491,
    "archived": false,
-   "pushed_at": "2026-12-21T01:03:51Z",
+   "pushed_at": "2026-12-21T08:55:41Z",
    "push": "<=30d",
    "package": "pypi:code-graph-rag@0.7.294",
    "package_source": "re-resolved",
@@ -399,7 +399,7 @@
    "repo": "exa-labs/exa-mcp-server",
    "category": "search",
    "exists": true,
-   "stars": 5360,
+   "stars": 5359,
    "archived": false,
    "pushed_at": "2026-12-19T03:34:34Z",
    "push": "<=30d",
@@ -408,6 +408,21 @@
    "score": 97,
    "label": "Healthy",
    "rank": 28
+  },
+  {
+   "repo": "IBM/mcp-context-forge",
+   "category": "cloud",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 5046,
+   "archived": false,
+   "pushed_at": "2026-12-19T17:01:08Z",
+   "push": "<=30d",
+   "package": "pypi:mcp-contextforge-gateway@1.1.3",
+   "package_source": "pyproject.toml",
+   "score": 97,
+   "label": "Healthy",
+   "rank": 29
   },
   {
    "repo": "basicmachines-co/basic-memory",
@@ -422,7 +437,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 29
+   "rank": 30
   },
   {
    "repo": "samuelgursky/davinci-resolve-mcp",
@@ -437,7 +452,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 30
+   "rank": 31
   },
   {
    "repo": "makenotion/notion-mcp-server",
@@ -452,13 +467,13 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 31
+   "rank": 32
   },
   {
    "repo": "stickerdaniel/linkedin-mcp-server",
    "category": "productivity",
    "exists": true,
-   "stars": 4558,
+   "stars": 4560,
    "archived": false,
    "pushed_at": "2026-12-21T02:46:59Z",
    "push": "<=30d",
@@ -466,7 +481,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 32
+   "rank": 33
   },
   {
    "repo": "CodeGraphContext/CodeGraphContext",
@@ -481,28 +496,43 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 33
+   "rank": 34
+  },
+  {
+   "repo": "open-webui/mcpo",
+   "category": "devtools",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 4449,
+   "archived": false,
+   "pushed_at": "2026-12-18T14:21:09Z",
+   "push": "<=30d",
+   "package": "pypi:mcpo@0.0.23",
+   "package_source": "pyproject.toml",
+   "score": 97,
+   "label": "Healthy",
+   "rank": 35
   },
   {
    "repo": "haris-musa/excel-mcp-server",
    "category": "files",
    "exists": true,
-   "stars": 4432,
+   "stars": 4431,
    "archived": false,
-   "pushed_at": "2026-12-19T15:14:15Z",
+   "pushed_at": "2026-12-21T08:26:56Z",
    "push": "<=30d",
    "package": "pypi:excel-mcp-server@2.5.6",
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 34
+   "rank": 36
   },
   {
    "repo": "hi-godot/godot-ai",
    "category": "other",
    "added": "2026-11-23",
    "exists": true,
-   "stars": 4230,
+   "stars": 4231,
    "archived": false,
    "pushed_at": "2026-12-20T12:25:01Z",
    "push": "<=30d",
@@ -510,7 +540,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 35
+   "rank": 37
   },
   {
    "repo": "googleanalytics/google-analytics-mcp",
@@ -525,7 +555,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 36
+   "rank": 38
   },
   {
    "repo": "neka-nat/freecad-mcp",
@@ -540,7 +570,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 37
+   "rank": 39
   },
   {
    "repo": "Minidoracat/mcp-feedback-enhanced",
@@ -555,14 +585,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 38
+   "rank": 40
   },
   {
    "repo": "taylorwilsdon/google_workspace_mcp",
    "category": "productivity",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 3687,
+   "stars": 3686,
    "archived": false,
    "pushed_at": "2026-12-20T23:04:18Z",
    "push": "<=30d",
@@ -570,14 +600,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 39
+   "rank": 41
   },
   {
    "repo": "punitarani/fli",
    "category": "other",
    "added": "2026-11-16",
    "exists": true,
-   "stars": 3663,
+   "stars": 3665,
    "archived": false,
    "pushed_at": "2026-11-25T22:59:19Z",
    "push": "<=30d",
@@ -585,7 +615,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 40
+   "rank": 42
   },
   {
    "repo": "southleft/figma-console-mcp",
@@ -600,7 +630,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 41
+   "rank": 43
   },
   {
    "repo": "ahujasid/ableton-mcp",
@@ -615,7 +645,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 42
+   "rank": 44
   },
   {
    "repo": "crystaldba/postgres-mcp",
@@ -629,7 +659,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 43
+   "rank": 45
   },
   {
    "repo": "vibheksoni/stealth-browser-mcp",
@@ -644,7 +674,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 44
+   "rank": 46
   },
   {
    "repo": "blazickjp/arxiv-mcp-server",
@@ -658,7 +688,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 45
+   "rank": 47
   },
   {
    "repo": "zhizhuodemao/js-reverse-mcp",
@@ -672,7 +702,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 46
+   "rank": 48
   },
   {
    "repo": "chrisryugj/korean-law-mcp",
@@ -687,7 +717,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 47
+   "rank": 49
   },
   {
    "repo": "zcaceres/markdownify-mcp",
@@ -702,14 +732,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 48
+   "rank": 50
   },
   {
    "repo": "dgunning/edgartools",
    "category": "other",
    "added": "2026-11-16",
    "exists": true,
-   "stars": 2986,
+   "stars": 2987,
    "archived": false,
    "pushed_at": "2026-12-21T01:00:47Z",
    "push": "<=30d",
@@ -717,7 +747,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 49
+   "rank": 51
   },
   {
    "repo": "jgravelle/jcodemunch-mcp",
@@ -732,7 +762,22 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 50
+   "rank": 52
+  },
+  {
+   "repo": "sparfenyuk/mcp-proxy",
+   "category": "devtools",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 2866,
+   "archived": false,
+   "pushed_at": "2026-12-20T17:00:49Z",
+   "push": "<=30d",
+   "package": "pypi:mcp-proxy@0.15.2",
+   "package_source": "pyproject.toml",
+   "score": 97,
+   "label": "Healthy",
+   "rank": 53
   },
   {
    "repo": "brightdata/brightdata-mcp",
@@ -747,14 +792,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 51
+   "rank": 54
   },
   {
    "repo": "yctimlin/mcp_excalidraw",
    "category": "other",
    "added": "2026-11-23",
    "exists": true,
-   "stars": 2768,
+   "stars": 2769,
    "archived": false,
    "pushed_at": "2026-11-28T16:29:01Z",
    "push": "<=30d",
@@ -762,7 +807,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 52
+   "rank": 55
   },
   {
    "repo": "perplexityai/modelcontextprotocol",
@@ -777,7 +822,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 53
+   "rank": 56
   },
   {
    "repo": "tavily-ai/tavily-mcp",
@@ -792,7 +837,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 54
+   "rank": 57
   },
   {
    "repo": "AminForou/mcp-gsc",
@@ -807,7 +852,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 55
+   "rank": 58
   },
   {
    "repo": "joshuayoes/ios-simulator-mcp",
@@ -821,7 +866,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 56
+   "rank": 59
   },
   {
    "repo": "doobidoo/mcp-memory-service",
@@ -836,14 +881,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 57
+   "rank": 60
   },
   {
    "repo": "vmoranv/jshookmcp",
    "category": "devtools",
    "added": "2026-12-07",
    "exists": true,
-   "stars": 2179,
+   "stars": 2180,
    "archived": false,
    "pushed_at": "2026-12-21T02:28:10Z",
    "push": "<=30d",
@@ -851,14 +896,14 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 58
+   "rank": 61
   },
   {
    "repo": "zereight/gitlab-mcp",
    "category": "devtools",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 2162,
+   "stars": 2163,
    "archived": false,
    "pushed_at": "2026-12-21T06:38:28Z",
    "push": "<=30d",
@@ -866,7 +911,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 59
+   "rank": 62
   },
   {
    "repo": "microsoft/azure-devops-mcp",
@@ -881,7 +926,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 60
+   "rank": 63
   },
   {
    "repo": "arabold/docs-mcp-server",
@@ -895,7 +940,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 61
+   "rank": 64
   },
   {
    "repo": "timescale/pg-aiguide",
@@ -910,7 +955,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 62
+   "rank": 65
   },
   {
    "repo": "HexRaysSA/ida-mcp",
@@ -925,7 +970,7 @@
    "package_source": "re-resolved",
    "score": 97,
    "label": "Healthy",
-   "rank": 63
+   "rank": 66
   },
   {
    "repo": "bitbonsai/mcpvault",
@@ -940,7 +985,22 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 64
+   "rank": 67
+  },
+  {
+   "repo": "punkpeye/mcp-remote",
+   "category": "devtools",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1711,
+   "archived": false,
+   "pushed_at": "2026-12-17T06:51:02Z",
+   "push": "<=30d",
+   "package": "npm:mcp-remote@0.19.0",
+   "package_source": "package.json",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 68
   },
   {
    "repo": "svnscha/mcp-windbg",
@@ -955,7 +1015,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 65
+   "rank": 69
   },
   {
    "repo": "brave/brave-search-mcp-server",
@@ -970,7 +1030,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 66
+   "rank": 70
   },
   {
    "repo": "Flux159/mcp-server-kubernetes",
@@ -984,7 +1044,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 67
+   "rank": 71
   },
   {
    "repo": "akfamily/aktools",
@@ -999,7 +1059,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 68
+   "rank": 72
   },
   {
    "repo": "robotmcp/ros-mcp-server",
@@ -1014,7 +1074,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 69
+   "rank": 73
   },
   {
    "repo": "designcomputer/mysql_mcp_server",
@@ -1029,7 +1089,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 70
+   "rank": 74
   },
   {
    "repo": "ihor-sokoliuk/mcp-searxng",
@@ -1044,7 +1104,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 71
+   "rank": 75
   },
   {
    "repo": "regenrek/deepwiki-mcp",
@@ -1059,7 +1119,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 72
+   "rank": 76
   },
   {
    "repo": "datalayer/jupyter-mcp-server",
@@ -1074,7 +1134,37 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 73
+   "rank": 77
+  },
+  {
+   "repo": "googleads/google-ads-mcp",
+   "category": "productivity",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1332,
+   "archived": false,
+   "pushed_at": "2026-12-18T17:00:15Z",
+   "push": "<=30d",
+   "package": "pypi:google-ads-mcp@0.0.7",
+   "package_source": "pyproject.toml",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 78
+  },
+  {
+   "repo": "diivi/aseprite-mcp",
+   "category": "other",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1237,
+   "archived": false,
+   "pushed_at": "2026-12-12T13:03:31Z",
+   "push": "<=30d",
+   "package": "pypi:aseprite-mcp@0.6.0",
+   "package_source": "pyproject.toml",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 79
   },
   {
    "repo": "Softeria/ms-365-mcp-server",
@@ -1089,7 +1179,22 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 74
+   "rank": 80
+  },
+  {
+   "repo": "nspady/google-calendar-mcp",
+   "category": "productivity",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1225,
+   "archived": false,
+   "pushed_at": "2026-12-12T01:09:25Z",
+   "push": "<=30d",
+   "package": "npm:@cocal/google-calendar-mcp@2.8.1",
+   "package_source": "package.json",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 81
   },
   {
    "repo": "alpacahq/alpaca-mcp-server",
@@ -1104,7 +1209,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 75
+   "rank": 82
   },
   {
    "repo": "alisaitteke/photoshop-mcp",
@@ -1119,7 +1224,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 76
+   "rank": 83
   },
   {
    "repo": "artokun/comfyui-mcp",
@@ -1134,7 +1239,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 77
+   "rank": 84
   },
   {
    "repo": "cyberkaida/reverse-engineering-assistant",
@@ -1149,7 +1254,22 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 78
+   "rank": 85
+  },
+  {
+   "repo": "rohitg00/kubectl-mcp-server",
+   "category": "cloud",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 979,
+   "archived": false,
+   "pushed_at": "2026-12-16T23:32:18Z",
+   "push": "<=30d",
+   "package": "npm:kubectl-mcp-server@2.0.0",
+   "package_source": "package.json",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 86
   },
   {
    "repo": "tufantunc/ssh-mcp",
@@ -1164,7 +1284,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 79
+   "rank": 87
   },
   {
    "repo": "CursorTouch/Android-MCP",
@@ -1179,7 +1299,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 80
+   "rank": 88
   },
   {
    "repo": "ClickHouse/mcp-clickhouse",
@@ -1194,7 +1314,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 81
+   "rank": 89
   },
   {
    "repo": "karanb192/reddit-mcp-buddy",
@@ -1209,7 +1329,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 82
+   "rank": 90
   },
   {
    "repo": "utensils/mcp-nixos",
@@ -1224,7 +1344,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 83
+   "rank": 91
   },
   {
    "repo": "vercel/next-devtools-mcp",
@@ -1239,7 +1359,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 84
+   "rank": 92
   },
   {
    "repo": "docling-project/docling-mcp",
@@ -1254,7 +1374,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 85
+   "rank": 93
   },
   {
    "repo": "line/line-bot-mcp-server",
@@ -1269,14 +1389,14 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 86
+   "rank": 94
   },
   {
    "repo": "cyanheads/obsidian-mcp-server",
    "category": "productivity",
    "added": "2026-11-16",
    "exists": true,
-   "stars": 735,
+   "stars": 733,
    "archived": false,
    "pushed_at": "2026-12-15T07:36:15Z",
    "push": "<=30d",
@@ -1284,7 +1404,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 87
+   "rank": 95
   },
   {
    "repo": "RekklesNA/ProxmoxMCP-Plus",
@@ -1300,14 +1420,14 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 88
+   "rank": 96
   },
   {
    "repo": "mozilla/firefox-devtools-mcp",
    "category": "browser",
    "added": "2026-11-02",
    "exists": true,
-   "stars": 692,
+   "stars": 693,
    "archived": false,
    "pushed_at": "2026-12-14T09:47:33Z",
    "renamed_to": "mozilla/firefox-mcp",
@@ -1316,7 +1436,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 89
+   "rank": 97
   },
   {
    "repo": "neondatabase/mcp-server-neon",
@@ -1331,7 +1451,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 90
+   "rank": 98
   },
   {
    "repo": "redis/mcp-redis",
@@ -1346,7 +1466,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 91
+   "rank": 99
   },
   {
    "repo": "GoogleCloudPlatform/cloud-run-mcp",
@@ -1361,7 +1481,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 92
+   "rank": 100
   },
   {
    "repo": "StuMason/coolify-mcp",
@@ -1376,7 +1496,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 93
+   "rank": 101
   },
   {
    "repo": "dbt-labs/dbt-mcp",
@@ -1391,7 +1511,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 94
+   "rank": 102
   },
   {
    "repo": "argoproj-labs/mcp-for-argocd",
@@ -1406,7 +1526,22 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 95
+   "rank": 103
+  },
+  {
+   "repo": "ankimcp/anki-mcp-server",
+   "category": "productivity",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 620,
+   "archived": false,
+   "pushed_at": "2026-12-18T13:33:48Z",
+   "push": "<=30d",
+   "package": "npm:@ankimcp/anki-mcp-server@0.28.1",
+   "package_source": "re-resolved",
+   "score": 96,
+   "label": "Healthy",
+   "rank": 104
   },
   {
    "repo": "kimtaeyoon83/mcp-server-youtube-transcript",
@@ -1421,7 +1556,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 96
+   "rank": 105
   },
   {
    "repo": "resend/resend-mcp",
@@ -1436,7 +1571,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 97
+   "rank": 106
   },
   {
    "repo": "kagisearch/kagimcp",
@@ -1451,7 +1586,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 98
+   "rank": 107
   },
   {
    "repo": "bvisible/mcp-ssh-manager",
@@ -1466,7 +1601,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 99
+   "rank": 108
   },
   {
    "repo": "openbnb-org/mcp-server-airbnb",
@@ -1481,7 +1616,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 100
+   "rank": 109
   },
   {
    "repo": "Doist/todoist-mcp",
@@ -1497,7 +1632,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 101
+   "rank": 110
   },
   {
    "repo": "tugcantopaloglu/godot-mcp",
@@ -1512,7 +1647,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 102
+   "rank": 111
   },
   {
    "repo": "anyproto/anytype-mcp",
@@ -1527,7 +1662,7 @@
    "package_source": "re-resolved",
    "score": 96,
    "label": "Healthy",
-   "rank": 103
+   "rank": 112
   },
   {
    "repo": "r-huijts/strava-mcp",
@@ -1542,7 +1677,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 104
+   "rank": 113
   },
   {
    "repo": "jkawamoto/mcp-youtube-transcript",
@@ -1557,7 +1692,22 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 105
+   "rank": 114
+  },
+  {
+   "repo": "NSHipster/sosumi.ai",
+   "category": "devtools",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 506,
+   "archived": false,
+   "pushed_at": "2026-12-14T19:08:12Z",
+   "push": "<=30d",
+   "package": "npm:@nshipster/sosumi@1.3.0",
+   "package_source": "re-resolved",
+   "score": 95,
+   "label": "Healthy",
+   "rank": 115
   },
   {
    "repo": "domdomegg/airtable-mcp-server",
@@ -1572,7 +1722,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 106
+   "rank": 116
   },
   {
    "repo": "shinpr/mcp-local-rag",
@@ -1587,7 +1737,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 107
+   "rank": 117
   },
   {
    "repo": "ivnvxd/mcp-server-odoo",
@@ -1602,7 +1752,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 108
+   "rank": 118
   },
   {
    "repo": "zhongweili/nanobanana-mcp-server",
@@ -1617,7 +1767,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 109
+   "rank": 119
   },
   {
    "repo": "Tiberriver256/mcp-server-azure-devops",
@@ -1632,7 +1782,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 110
+   "rank": 120
   },
   {
    "repo": "tableau/tableau-mcp",
@@ -1647,7 +1797,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 111
+   "rank": 121
   },
   {
    "repo": "makeplane/plane-mcp-server",
@@ -1662,7 +1812,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 112
+   "rank": 122
   },
   {
    "repo": "mapbox/mcp-server",
@@ -1677,7 +1827,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 113
+   "rank": 123
   },
   {
    "repo": "apache/doris-mcp-server",
@@ -1692,14 +1842,14 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 114
+   "rank": 124
   },
   {
    "repo": "bitwarden/mcp-server",
    "category": "productivity",
    "added": "2026-12-14",
    "exists": true,
-   "stars": 355,
+   "stars": 354,
    "archived": false,
    "pushed_at": "2026-12-18T21:58:09Z",
    "push": "<=30d",
@@ -1707,7 +1857,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 115
+   "rank": 125
   },
   {
    "repo": "gimp-mcp/gimp-mcp",
@@ -1722,7 +1872,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 116
+   "rank": 126
   },
   {
    "repo": "postmanlabs/postman-mcp-server",
@@ -1737,7 +1887,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 117
+   "rank": 127
   },
   {
    "repo": "tinyfish-io/agentql-mcp",
@@ -1752,7 +1902,7 @@
    "package_source": "re-resolved",
    "score": 95,
    "label": "Healthy",
-   "rank": 118
+   "rank": 128
   },
   {
    "repo": "auth0/auth0-mcp-server",
@@ -1767,7 +1917,7 @@
    "package_source": "re-resolved",
    "score": 94,
    "label": "Healthy",
-   "rank": 119
+   "rank": 129
   },
   {
    "repo": "pinecone-io/pinecone-mcp",
@@ -1782,7 +1932,7 @@
    "package_source": "re-resolved",
    "score": 94,
    "label": "Healthy",
-   "rank": 120
+   "rank": 130
   },
   {
    "repo": "openags/paper-search-mcp",
@@ -1797,7 +1947,7 @@
    "package_source": "re-resolved",
    "score": 87,
    "label": "Healthy",
-   "rank": 121
+   "rank": 131
   },
   {
    "repo": "Jpisnice/shadcn-ui-mcp-server",
@@ -1811,7 +1961,7 @@
    "package_source": "re-resolved",
    "score": 87,
    "label": "Healthy",
-   "rank": 122
+   "rank": 132
   },
   {
    "repo": "jamubc/gemini-mcp-tool",
@@ -1825,7 +1975,7 @@
    "package_source": "re-resolved",
    "score": 87,
    "label": "Healthy",
-   "rank": 123
+   "rank": 133
   },
   {
    "repo": "MiniMax-AI/MiniMax-MCP",
@@ -1840,7 +1990,37 @@
    "package_source": "re-resolved",
    "score": 86,
    "label": "Healthy",
-   "rank": 124
+   "rank": 134
+  },
+  {
+   "repo": "classfang/ssh-mcp-server",
+   "category": "cloud",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1159,
+   "archived": false,
+   "pushed_at": "2026-11-04T06:27:41Z",
+   "push": "30-90d",
+   "package": "npm:@fangjunjie/ssh-mcp-server@1.11.0",
+   "package_source": "package.json",
+   "score": 86,
+   "label": "Healthy",
+   "rank": 135
+  },
+  {
+   "repo": "genomoncology/biomcp",
+   "category": "search",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 701,
+   "archived": false,
+   "pushed_at": "2026-11-10T19:39:03Z",
+   "push": "30-90d",
+   "package": "pypi:biomcp-cli@0.9.3",
+   "package_source": "pyproject.toml",
+   "score": 86,
+   "label": "Healthy",
+   "rank": 136
   },
   {
    "repo": "a-bonus/google-docs-mcp",
@@ -1855,7 +2035,7 @@
    "package_source": "re-resolved",
    "score": 86,
    "label": "Healthy",
-   "rank": 125
+   "rank": 137
   },
   {
    "repo": "motherduckdb/mcp-server-motherduck",
@@ -1870,7 +2050,7 @@
    "package_source": "re-resolved",
    "score": 85,
    "label": "Healthy",
-   "rank": 126
+   "rank": 138
   },
   {
    "repo": "pab1it0/prometheus-mcp-server",
@@ -1885,36 +2065,36 @@
    "package_source": "re-resolved",
    "score": 85,
    "label": "Healthy",
-   "rank": 127
+   "rank": 139
   },
   {
    "repo": "upstash/context7",
    "category": "devtools",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 66758,
+   "stars": 66762,
    "archived": false,
-   "pushed_at": "2026-12-20T21:22:21Z",
+   "pushed_at": "2026-12-21T08:41:56Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 80,
    "label": "Healthy",
-   "rank": 128
+   "rank": 140
   },
   {
    "repo": "DeusData/codebase-memory-mcp",
    "category": "devtools",
    "exists": true,
-   "stars": 50216,
+   "stars": 50219,
    "archived": false,
-   "pushed_at": "2026-12-21T04:54:02Z",
+   "pushed_at": "2026-12-21T08:41:26Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 79,
    "label": "Healthy",
-   "rank": 129
+   "rank": 141
   },
   {
    "repo": "github/github-mcp-server",
@@ -1928,13 +2108,13 @@
    "package_source": "none found",
    "score": 79,
    "label": "Healthy",
-   "rank": 130
+   "rank": 142
   },
   {
    "repo": "xpzouying/xiaohongshu-mcp",
    "category": "other",
    "exists": true,
-   "stars": 17825,
+   "stars": 17827,
    "archived": false,
    "pushed_at": "2026-12-21T04:36:44Z",
    "push": "<=30d",
@@ -1942,7 +2122,7 @@
    "package_source": "none found",
    "score": 79,
    "label": "Healthy",
-   "rank": 131
+   "rank": 143
   },
   {
    "repo": "googleapis/mcp-toolbox",
@@ -1956,13 +2136,13 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 132
+   "rank": 144
   },
   {
    "repo": "CoplayDev/unity-mcp",
    "category": "other",
    "exists": true,
-   "stars": 16855,
+   "stars": 16859,
    "archived": false,
    "pushed_at": "2026-12-15T00:16:49Z",
    "push": "<=30d",
@@ -1970,13 +2150,13 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 133
+   "rank": 145
   },
   {
    "repo": "awslabs/mcp",
    "category": "cloud",
    "exists": true,
-   "stars": 10047,
+   "stars": 10049,
    "archived": false,
    "pushed_at": "2026-12-21T01:30:45Z",
    "push": "<=30d",
@@ -1984,7 +2164,7 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 134
+   "rank": 146
   },
   {
    "repo": "Gentleman-Programming/engram",
@@ -1999,14 +2179,14 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 135
+   "rank": 147
   },
   {
    "repo": "bethington/ghidra-mcp",
    "category": "devtools",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 6537,
+   "stars": 6538,
    "archived": false,
    "pushed_at": "2026-12-18T10:53:19Z",
    "push": "<=30d",
@@ -2014,14 +2194,14 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 136
+   "rank": 148
   },
   {
    "repo": "jgraph/drawio-mcp",
    "category": "other",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 6010,
+   "stars": 6012,
    "archived": false,
    "pushed_at": "2026-12-20T13:15:16Z",
    "push": "<=30d",
@@ -2029,7 +2209,7 @@
    "package_source": "none found",
    "score": 78,
    "label": "Healthy",
-   "rank": 137
+   "rank": 149
   },
   {
    "repo": "clidey/whodb",
@@ -2044,7 +2224,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 138
+   "rank": 150
   },
   {
    "repo": "IvanMurzak/Unity-MCP",
@@ -2059,7 +2239,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 139
+   "rank": 151
   },
   {
    "repo": "google/mcp",
@@ -2073,7 +2253,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 140
+   "rank": 152
   },
   {
    "repo": "cloudflare/mcp-server-cloudflare",
@@ -2087,7 +2267,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 141
+   "rank": 153
   },
   {
    "repo": "skyhook-io/radar",
@@ -2096,13 +2276,13 @@
    "exists": true,
    "stars": 4502,
    "archived": false,
-   "pushed_at": "2026-12-21T07:55:11Z",
+   "pushed_at": "2026-12-21T08:39:16Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 142
+   "rank": 154
   },
   {
    "repo": "antvis/mcp-server-chart",
@@ -2116,14 +2296,14 @@
    "package_source": "re-resolved",
    "score": 77,
    "label": "Healthy",
-   "rank": 143
+   "rank": 155
   },
   {
    "repo": "bytebase/dbhub",
    "category": "databases",
    "added": "2026-11-02",
    "exists": true,
-   "stars": 4167,
+   "stars": 4168,
    "archived": false,
    "pushed_at": "2026-12-18T10:56:26Z",
    "push": "<=30d",
@@ -2131,7 +2311,22 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 144
+   "rank": 156
+  },
+  {
+   "repo": "openai/mcpfs",
+   "category": "files",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 4154,
+   "archived": false,
+   "pushed_at": "2026-12-01T22:52:24Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 77,
+   "label": "Healthy",
+   "rank": 157
   },
   {
    "repo": "mixelpixx/KiCAD-MCP-Server",
@@ -2145,7 +2340,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 145
+   "rank": 158
   },
   {
    "repo": "microsoft/mcp",
@@ -2160,7 +2355,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 146
+   "rank": 159
   },
   {
    "repo": "aws/agent-toolkit-for-aws",
@@ -2175,7 +2370,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 147
+   "rank": 160
   },
   {
    "repo": "grafana/mcp-grafana",
@@ -2190,7 +2385,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 148
+   "rank": 161
   },
   {
    "repo": "laravel/boost",
@@ -2199,20 +2394,20 @@
    "exists": true,
    "stars": 3706,
    "archived": false,
-   "pushed_at": "2026-12-20T09:12:08Z",
+   "pushed_at": "2026-12-21T08:55:23Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 149
+   "rank": 162
   },
   {
    "repo": "software-mansion/argent",
    "category": "devtools",
    "added": "2026-11-23",
    "exists": true,
-   "stars": 3422,
+   "stars": 3423,
    "archived": false,
    "pushed_at": "2026-12-21T07:34:56Z",
    "push": "<=30d",
@@ -2220,7 +2415,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 150
+   "rank": 163
   },
   {
    "repo": "coddingtonbear/obsidian-local-rest-api",
@@ -2235,7 +2430,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 151
+   "rank": 164
   },
   {
    "repo": "zinja-coder/jadx-ai-mcp",
@@ -2250,14 +2445,14 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 152
+   "rank": 165
   },
   {
    "repo": "supabase/mcp",
    "category": "databases",
    "added": "2026-10-19",
    "exists": true,
-   "stars": 3068,
+   "stars": 3069,
    "archived": false,
    "pushed_at": "2026-12-21T06:37:32Z",
    "push": "<=30d",
@@ -2265,7 +2460,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 153
+   "rank": 166
   },
   {
    "repo": "duty1g/x64dbg-mcp-server",
@@ -2279,7 +2474,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 154
+   "rank": 167
   },
   {
    "repo": "Joooook/12306-mcp",
@@ -2294,7 +2489,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 155
+   "rank": 168
   },
   {
    "repo": "0xMassi/webclaw",
@@ -2309,7 +2504,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 156
+   "rank": 169
   },
   {
    "repo": "containers/kubernetes-mcp-server",
@@ -2323,7 +2518,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 157
+   "rank": 170
   },
   {
    "repo": "chigwell/telegram-mcp",
@@ -2338,7 +2533,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 158
+   "rank": 171
   },
   {
    "repo": "benborla/mcp-server-mysql",
@@ -2352,7 +2547,7 @@
    "package_source": "re-resolved",
    "score": 77,
    "label": "Healthy",
-   "rank": 159
+   "rank": 172
   },
   {
    "repo": "mattt/iMCP",
@@ -2367,7 +2562,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 160
+   "rank": 173
   },
   {
    "repo": "MicrosoftDocs/mcp",
@@ -2382,7 +2577,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 161
+   "rank": 174
   },
   {
    "repo": "anysearch-ai/anysearch-mcp-server",
@@ -2396,7 +2591,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 162
+   "rank": 175
   },
   {
    "repo": "matlab/matlab-mcp-server",
@@ -2410,7 +2605,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 163
+   "rank": 176
   },
   {
    "repo": "WordPress/mcp-adapter",
@@ -2425,7 +2620,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 164
+   "rank": 177
   },
   {
    "repo": "iwe-org/iwe",
@@ -2440,7 +2635,7 @@
    "package_source": "none found",
    "score": 77,
    "label": "Healthy",
-   "rank": 165
+   "rank": 178
   },
   {
    "repo": "supermemoryai/supermemory-mcp",
@@ -2455,7 +2650,22 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 166
+   "rank": 179
+  },
+  {
+   "repo": "EL4CTEO/rust-blender-mcp",
+   "category": "other",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1671,
+   "archived": false,
+   "pushed_at": "2026-12-18T18:26:34Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 76,
+   "label": "Healthy",
+   "rank": 180
   },
   {
    "repo": "Taxuspt/garmin_mcp",
@@ -2470,7 +2680,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 167
+   "rank": 181
   },
   {
    "repo": "datagouv/datagouv-mcp",
@@ -2485,14 +2695,14 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 168
+   "rank": 182
   },
   {
    "repo": "nickclyde/duckduckgo-mcp-server",
    "category": "search",
    "added": "2026-11-02",
    "exists": true,
-   "stars": 1615,
+   "stars": 1614,
    "archived": false,
    "pushed_at": "2026-09-04T18:31:25Z",
    "push": "90-365d",
@@ -2500,7 +2710,7 @@
    "package_source": "re-resolved",
    "score": 76,
    "label": "Healthy",
-   "rank": 169
+   "rank": 183
   },
   {
    "repo": "qdrant/mcp-server-qdrant",
@@ -2514,7 +2724,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 170
+   "rank": 184
   },
   {
    "repo": "hashicorp/terraform-mcp-server",
@@ -2528,7 +2738,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 171
+   "rank": 185
   },
   {
    "repo": "lgazo/drawio-mcp-server",
@@ -2543,7 +2753,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 172
+   "rank": 186
   },
   {
    "repo": "fastcrw/crw",
@@ -2552,13 +2762,13 @@
    "exists": true,
    "stars": 1406,
    "archived": false,
-   "pushed_at": "2026-12-21T01:32:25Z",
+   "pushed_at": "2026-12-21T08:44:16Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 173
+   "rank": 187
   },
   {
    "repo": "microsoft/powerbi-modeling-mcp",
@@ -2573,7 +2783,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 174
+   "rank": 188
   },
   {
    "repo": "sirkirby/unifi-mcp",
@@ -2588,7 +2798,22 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 175
+   "rank": 189
+  },
+  {
+   "repo": "cookjohn/zotero-mcp",
+   "category": "productivity",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 1314,
+   "archived": false,
+   "pushed_at": "2026-12-19T08:06:00Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 76,
+   "label": "Healthy",
+   "rank": 190
   },
   {
    "repo": "cloudflare/mcp",
@@ -2603,7 +2828,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 176
+   "rank": 191
   },
   {
    "repo": "jingcheng-chen/rhinomcp",
@@ -2618,7 +2843,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 177
+   "rank": 192
   },
   {
    "repo": "atlassian/atlassian-mcp-server",
@@ -2633,7 +2858,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 178
+   "rank": 193
   },
   {
    "repo": "ref-tools/ref-tools-mcp",
@@ -2648,7 +2873,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 179
+   "rank": 194
   },
   {
    "repo": "TencentCloudBase/CloudBase-AI-Toolkit",
@@ -2657,13 +2882,13 @@
    "exists": true,
    "stars": 1179,
    "archived": false,
-   "pushed_at": "2026-12-20T14:43:39Z",
+   "pushed_at": "2026-12-21T08:46:31Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 180
+   "rank": 195
   },
   {
    "repo": "mongodb-js/mongodb-mcp-server",
@@ -2672,13 +2897,13 @@
    "exists": true,
    "stars": 1173,
    "archived": false,
-   "pushed_at": "2026-12-21T06:54:54Z",
+   "pushed_at": "2026-12-21T08:54:06Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 181
+   "rank": 196
   },
   {
    "repo": "ChiR24/Unreal_mcp",
@@ -2693,14 +2918,14 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 182
+   "rank": 197
   },
   {
    "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
    "category": "other",
    "added": "2026-11-30",
    "exists": true,
-   "stars": 1096,
+   "stars": 1097,
    "archived": false,
    "pushed_at": "2026-12-19T05:42:17Z",
    "push": "<=30d",
@@ -2708,7 +2933,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 183
+   "rank": 198
   },
   {
    "repo": "getsentry/toolkit",
@@ -2723,7 +2948,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 184
+   "rank": 199
   },
   {
    "repo": "sbroenne/mcp-server-excel",
@@ -2732,13 +2957,28 @@
    "exists": true,
    "stars": 999,
    "archived": false,
-   "pushed_at": "2026-12-20T08:05:19Z",
+   "pushed_at": "2026-12-21T08:50:23Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 185
+   "rank": 200
+  },
+  {
+   "repo": "microsoft/mcp-gateway",
+   "category": "cloud",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 946,
+   "archived": false,
+   "pushed_at": "2026-12-16T23:28:30Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 76,
+   "label": "Healthy",
+   "rank": 201
   },
   {
    "repo": "jina-ai/MCP",
@@ -2753,7 +2993,22 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 186
+   "rank": 202
+  },
+  {
+   "repo": "blacktop/ida-mcp-rs",
+   "category": "devtools",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 927,
+   "archived": false,
+   "pushed_at": "2026-12-14T09:56:42Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 76,
+   "label": "Healthy",
+   "rank": 203
   },
   {
    "repo": "mihai-dinculescu/tapo",
@@ -2768,14 +3023,29 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 187
+   "rank": 204
+  },
+  {
+   "repo": "msrbuilds/elementor-mcp",
+   "category": "productivity",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 783,
+   "archived": false,
+   "pushed_at": "2026-12-20T23:32:35Z",
+   "push": "<=30d",
+   "package": null,
+   "package_source": "none found",
+   "score": 76,
+   "label": "Healthy",
+   "rank": 205
   },
   {
    "repo": "puran-water/autocad-mcp",
    "category": "other",
    "added": "2026-11-30",
    "exists": true,
-   "stars": 774,
+   "stars": 776,
    "archived": false,
    "pushed_at": "2026-12-19T01:12:58Z",
    "push": "<=30d",
@@ -2783,7 +3053,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 188
+   "rank": 206
   },
   {
    "repo": "eat-pray-ai/yutu",
@@ -2798,7 +3068,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 189
+   "rank": 207
   },
   {
    "repo": "elastic/mcp-server-elasticsearch",
@@ -2814,7 +3084,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 190
+   "rank": 208
   },
   {
    "repo": "SonarSource/sonarqube-mcp-server",
@@ -2829,7 +3099,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 191
+   "rank": 209
   },
   {
    "repo": "jfarcand/mirroir-mcp",
@@ -2844,7 +3114,7 @@
    "package_source": "none found",
    "score": 76,
    "label": "Healthy",
-   "rank": 192
+   "rank": 210
   },
   {
    "repo": "marcelmarais/spotify-mcp-server",
@@ -2859,7 +3129,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 193
+   "rank": 211
   },
   {
    "repo": "intuit/quickbooks-online-mcp-server",
@@ -2874,7 +3144,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 194
+   "rank": 212
   },
   {
    "repo": "mondaycom/mcp",
@@ -2889,7 +3159,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 195
+   "rank": 213
   },
   {
    "repo": "radareorg/radare2-mcp",
@@ -2904,7 +3174,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 196
+   "rank": 214
   },
   {
    "repo": "spences10/mcp-omnisearch",
@@ -2913,20 +3183,20 @@
    "exists": true,
    "stars": 361,
    "archived": false,
-   "pushed_at": "2026-12-20T13:25:39Z",
+   "pushed_at": "2026-12-21T08:44:09Z",
    "push": "<=30d",
    "package": null,
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 197
+   "rank": 215
   },
   {
    "repo": "hypothesi/mcp-server-tauri",
    "category": "devtools",
    "added": "2026-12-07",
    "exists": true,
-   "stars": 345,
+   "stars": 346,
    "archived": false,
    "pushed_at": "2026-12-10T01:15:11Z",
    "push": "<=30d",
@@ -2934,7 +3204,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 198
+   "rank": 216
   },
   {
    "repo": "huggingface/hf-mcp-server",
@@ -2949,7 +3219,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 199
+   "rank": 217
   },
   {
    "repo": "apollographql/apollo-mcp-server",
@@ -2964,7 +3234,7 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 200
+   "rank": 218
   },
   {
    "repo": "neo4j/mcp",
@@ -2979,13 +3249,13 @@
    "package_source": "none found",
    "score": 75,
    "label": "Healthy",
-   "rank": 201
+   "rank": 219
   },
   {
    "repo": "tadata-org/fastapi_mcp",
    "category": "devtools",
    "exists": true,
-   "stars": 12034,
+   "stars": 12035,
    "archived": false,
    "pushed_at": "2025-11-24T14:51:54Z",
    "push": ">365d",
@@ -2993,7 +3263,7 @@
    "package_source": "re-resolved",
    "score": 73,
    "label": "Stale",
-   "rank": 202
+   "rank": 220
   },
   {
    "repo": "executeautomation/mcp-playwright",
@@ -3007,7 +3277,7 @@
    "package_source": "re-resolved",
    "score": 73,
    "label": "Stale",
-   "rank": 203
+   "rank": 221
   },
   {
    "repo": "cjo4m06/mcp-shrimp-task-manager",
@@ -3021,7 +3291,7 @@
    "package_source": "re-resolved",
    "score": 72,
    "label": "Stale",
-   "rank": 204
+   "rank": 222
   },
   {
    "repo": "leonardsellem/n8n-mcp-server",
@@ -3035,7 +3305,7 @@
    "package_source": "re-resolved",
    "score": 71,
    "label": "Stale",
-   "rank": 205
+   "rank": 223
   },
   {
    "repo": "chroma-core/chroma-mcp",
@@ -3050,13 +3320,13 @@
    "package_source": "re-resolved",
    "score": 71,
    "label": "Stale",
-   "rank": 206
+   "rank": 224
   },
   {
    "repo": "LaurieWired/GhidraMCP",
    "category": "devtools",
    "exists": true,
-   "stars": 12360,
+   "stars": 12361,
    "archived": false,
    "pushed_at": "2026-10-10T20:08:37Z",
    "push": "30-90d",
@@ -3064,7 +3334,7 @@
    "package_source": "none found",
    "score": 68,
    "label": "Stale",
-   "rank": 207
+   "rank": 225
   },
   {
    "repo": "AgentDeskAI/browser-tools-mcp",
@@ -3078,7 +3348,22 @@
    "package_source": "none found",
    "score": 68,
    "label": "Stale",
-   "rank": 208
+   "rank": 226
+  },
+  {
+   "repo": "CoderGamester/mcp-unity",
+   "category": "other",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 2023,
+   "archived": false,
+   "pushed_at": "2026-10-11T12:20:40Z",
+   "push": "30-90d",
+   "package": null,
+   "package_source": "none found",
+   "score": 67,
+   "label": "Stale",
+   "rank": 227
   },
   {
    "repo": "mukul975/cve-mcp-server",
@@ -3092,14 +3377,29 @@
    "package_source": "none found",
    "score": 67,
    "label": "Stale",
-   "rank": 209
+   "rank": 228
+  },
+  {
+   "repo": "googleapis/gcloud-mcp",
+   "category": "cloud",
+   "added": "2026-12-21",
+   "exists": true,
+   "stars": 971,
+   "archived": false,
+   "pushed_at": "2026-10-17T19:03:01Z",
+   "push": "30-90d",
+   "package": null,
+   "package_source": "none found",
+   "score": 66,
+   "label": "Stale",
+   "rank": 229
   },
   {
    "repo": "0x4m4/hexstrike-ai",
    "category": "other",
    "added": "2026-11-02",
    "exists": true,
-   "stars": 16199,
+   "stars": 16206,
    "archived": false,
    "pushed_at": "2026-08-03T14:33:09Z",
    "push": "90-365d",
@@ -3107,7 +3407,7 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 210
+   "rank": 230
   },
   {
    "repo": "hangwin/mcp-chrome",
@@ -3121,13 +3421,13 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 211
+   "rank": 231
   },
   {
    "repo": "idosal/git-mcp",
    "category": "devtools",
    "exists": true,
-   "stars": 8577,
+   "stars": 8576,
    "archived": false,
    "pushed_at": "2026-05-08T14:21:24Z",
    "push": "90-365d",
@@ -3135,7 +3435,7 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 212
+   "rank": 232
   },
   {
    "repo": "Coding-Solo/godot-mcp",
@@ -3149,7 +3449,7 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 213
+   "rank": 233
   },
   {
    "repo": "grab/cursor-talk-to-figma-mcp",
@@ -3163,7 +3463,7 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 214
+   "rank": 234
   },
   {
    "repo": "excalidraw/excalidraw-mcp",
@@ -3177,7 +3477,7 @@
    "package_source": "none found",
    "score": 58,
    "label": "Stale",
-   "rank": 215
+   "rank": 235
   },
   {
    "repo": "MarkusPfundstein/mcp-obsidian",
@@ -3191,7 +3491,7 @@
    "package_source": "none found",
    "score": 57,
    "label": "Stale",
-   "rank": 216
+   "rank": 236
   },
   {
    "repo": "Pimzino/spec-workflow-mcp",
@@ -3205,7 +3505,7 @@
    "package_source": "none found",
    "score": 57,
    "label": "Stale",
-   "rank": 217
+   "rank": 237
   },
   {
    "repo": "6551Team/opennews-mcp",
@@ -3219,7 +3519,7 @@
    "package_source": "none found",
    "score": 57,
    "label": "Stale",
-   "rank": 218
+   "rank": 238
   },
   {
    "repo": "louislva/claude-peers-mcp",
@@ -3233,7 +3533,7 @@
    "package_source": "none found",
    "score": 57,
    "label": "Stale",
-   "rank": 219
+   "rank": 239
   },
   {
    "repo": "korotovsky/slack-mcp-server",
@@ -3247,7 +3547,7 @@
    "package_source": "none found",
    "score": 57,
    "label": "Stale",
-   "rank": 220
+   "rank": 240
   },
   {
    "repo": "isaacphi/mcp-language-server",
@@ -3261,13 +3561,13 @@
    "package_source": "none found",
    "score": 56,
    "label": "Stale",
-   "rank": 221
+   "rank": 241
   },
   {
    "repo": "lharries/whatsapp-mcp",
    "category": "productivity",
    "exists": true,
-   "stars": 7116,
+   "stars": 7117,
    "archived": false,
    "pushed_at": "2025-07-13T17:22:00Z",
    "push": ">365d",
@@ -3275,7 +3575,7 @@
    "package_source": "none found",
    "score": 53,
    "label": "Stale",
-   "rank": 222
+   "rank": 242
   },
   {
    "repo": "financial-datasets/mcp-server",
@@ -3289,7 +3589,7 @@
    "package_source": "none found",
    "score": 52,
    "label": "Stale",
-   "rank": 223
+   "rank": 243
   },
   {
    "repo": "coleam00/mcp-crawl4ai-rag",
@@ -3303,7 +3603,7 @@
    "package_source": "none found",
    "score": 52,
    "label": "Stale",
-   "rank": 224
+   "rank": 244
   },
   {
    "repo": "chongdashu/unreal-mcp",
@@ -3317,7 +3617,7 @@
    "package_source": "none found",
    "score": 52,
    "label": "Stale",
-   "rank": 225
+   "rank": 245
   },
   {
    "repo": "noopstudios/interactive-feedback-mcp",
@@ -3331,7 +3631,7 @@
    "package_source": "none found",
    "score": 51,
    "label": "Stale",
-   "rank": 226
+   "rank": 246
   },
   {
    "repo": "anaisbetts/mcp-installer",
@@ -3345,7 +3645,7 @@
    "package_source": "none found",
    "score": 51,
    "label": "Stale",
-   "rank": 227
+   "rank": 247
   },
   {
    "repo": "PleasePrompto/notebooklm-mcp",
@@ -3359,7 +3659,7 @@
    "package_source": "re-resolved",
    "score": 57,
    "label": "Archived",
-   "rank": 228
+   "rank": 248
   },
   {
    "repo": "browserbase/mcp-server-browserbase",
@@ -3373,7 +3673,7 @@
    "package_source": "re-resolved",
    "score": 57,
    "label": "Archived",
-   "rank": 229
+   "rank": 249
   },
   {
    "repo": "GongRzhe/Office-Word-MCP-Server",
@@ -3387,7 +3687,7 @@
    "package_source": "re-resolved",
    "score": 57,
    "label": "Archived",
-   "rank": 230
+   "rank": 250
   },
   {
    "repo": "GongRzhe/Office-PowerPoint-MCP-Server",
@@ -3401,7 +3701,7 @@
    "package_source": "re-resolved",
    "score": 57,
    "label": "Archived",
-   "rank": 231
+   "rank": 251
   },
   {
    "repo": "docker/mcp-gateway",
@@ -3416,7 +3716,7 @@
    "package_source": "none found",
    "score": 46,
    "label": "Archived",
-   "rank": 232
+   "rank": 252
   },
   {
    "repo": "supermemoryai/apple-mcp",
@@ -3430,7 +3730,7 @@
    "package_source": "none found",
    "score": 32,
    "label": "Archived",
-   "rank": 233
+   "rank": 253
   }
  ]
 }
