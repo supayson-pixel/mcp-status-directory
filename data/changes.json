@@ -1,5 +1,26 @@
 [
  {
+  "checked_at": "2026-12-22T07:58:30Z",
+  "counts": {
+   "Healthy": 218,
+   "Stale": 29,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 151,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "classfang/ssh-mcp-server: score 86 \u2192 96",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "genomoncology/biomcp: score 86 \u2192 96",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "pab1it0/prometheus-mcp-server: score 85 \u2192 95",
+   "datagouv/datagouv-mcp: Healthy \u2192 Stale (76 \u2192 66)"
+  ]
+ },
+ {
   "checked_at": "2026-12-21T08:55:36Z",
   "counts": {
    "Healthy": 219,
@@ -1133,17 +1154,5 @@
   "changes": [
    "mukul975/cve-mcp-server: Healthy \u2192 Stale (76 \u2192 66)"
   ]
- },
- {
-  "checked_at": "2026-10-31T07:54:50Z",
-  "counts": {
-   "Healthy": 65,
-   "Stale": 23,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": []
  }
 ]
