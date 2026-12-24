@@ -1,5 +1,26 @@
 [
  {
+  "checked_at": "2026-12-24T08:00:30Z",
+  "counts": {
+   "Healthy": 219,
+   "Stale": 28,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 151,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "nickclyde/duckduckgo-mcp-server: score 76 \u2192 96",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "BeehiveInnovations/pal-mcp-server: score 98 \u2192 88",
+   "regenrek/deepwiki-mcp: score 96 \u2192 86",
+   "CursorTouch/Android-MCP: score 96 \u2192 86"
+  ]
+ },
+ {
   "checked_at": "2026-12-23T07:57:33Z",
   "counts": {
    "Healthy": 219,
@@ -1146,17 +1167,5 @@
    "0x4m4/hexstrike-ai: added to directory (other) \u2014 Stale 68, 13,283\u2605",
    "intuit/quickbooks-online-mcp-server: added to directory (productivity) \u2014 Stale 65, 440\u2605"
   ]
- },
- {
-  "checked_at": "2026-11-02T08:01:04Z",
-  "counts": {
-   "Healthy": 64,
-   "Stale": 24,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 48,
-  "api_errors": 0,
-  "changes": []
  }
 ]
