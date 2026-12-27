@@ -1,5 +1,23 @@
 [
  {
+  "checked_at": "2026-12-27T07:55:47Z",
+  "counts": {
+   "Healthy": 218,
+   "Stale": 29,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 151,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "punitarani/fli: score 97 \u2192 87"
+  ]
+ },
+ {
   "checked_at": "2026-12-26T07:53:08Z",
   "counts": {
    "Healthy": 218,
@@ -1143,19 +1161,5 @@
   "packages_verified": 60,
   "api_errors": 0,
   "changes": []
- },
- {
-  "checked_at": "2026-11-04T07:52:01Z",
-  "counts": {
-   "Healthy": 82,
-   "Stale": 26,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 60,
-  "api_errors": 0,
-  "changes": [
-   "Jpisnice/shadcn-ui-mcp-server: score 97 \u2192 87"
-  ]
  }
 ]
