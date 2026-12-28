@@ -1,5 +1,24 @@
 [
  {
+  "checked_at": "2026-12-28T07:52:58Z",
+  "counts": {
+   "Healthy": 217,
+   "Stale": 30,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 151,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "EL4CTEO/rust-blender-mcp: score 76 \u2192 77",
+   "coddingtonbear/obsidian-local-rest-api: Healthy \u2192 Stale (77 \u2192 67)"
+  ]
+ },
+ {
   "checked_at": "2026-12-27T07:55:47Z",
   "counts": {
    "Healthy": 218,
@@ -1149,17 +1168,5 @@
   "changes": [
    "matlab/matlab-mcp-server: score 76 \u2192 77"
   ]
- },
- {
-  "checked_at": "2026-11-05T08:02:29Z",
-  "counts": {
-   "Healthy": 82,
-   "Stale": 26,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 60,
-  "api_errors": 0,
-  "changes": []
  }
 ]
