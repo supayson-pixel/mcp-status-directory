@@ -1,5 +1,42 @@
 [
  {
+  "checked_at": "2026-12-28T09:09:50Z",
+  "counts": {
+   "Healthy": 233,
+   "Stale": 34,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 161,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "Mcp-Brasil/mcp-brasil: added to directory (search) \u2014 Healthy 97, 1,911\u2605",
+   "clipy-recorder/clipy-mcp: added to directory (other) \u2014 Healthy 96, 1,055\u2605",
+   "johnhuang316/code-index-mcp: added to directory (devtools) \u2014 Healthy 96, 1,005\u2605",
+   "zcaceres/fetch-mcp: added to directory (browser) \u2014 Healthy 96, 838\u2605",
+   "wshobson/maverick-mcp: added to directory (other) \u2014 Healthy 96, 746\u2605",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "Wh1isper/mcp-email-server: added to directory (productivity) \u2014 Healthy 95, 465\u2605",
+   "Comfy-Org/comfy-mcp: added to directory (ai) \u2014 Healthy 95, 456\u2605",
+   "samanhappy/mcphub: added to directory (cloud) \u2014 Healthy 77, 2,955\u2605",
+   "kimsungwhee/apple-docs-mcp: added to directory (devtools) \u2014 Healthy 76, 1,397\u2605",
+   "gethopp/figma-mcp-bridge: added to directory (devtools) \u2014 Healthy 76, 1,069\u2605",
+   "JetBrains/mcp-jetbrains: added to directory (devtools) \u2014 Healthy 76, 963\u2605",
+   "suekou/mcp-notion-server: added to directory (productivity) \u2014 Healthy 76, 926\u2605",
+   "symgraph/GhidrAssistMCP: added to directory (devtools) \u2014 Healthy 76, 833\u2605",
+   "microsoft/DebugMCP: added to directory (devtools) \u2014 Healthy 76, 599\u2605",
+   "nkarasiak/qgis-mcp: added to directory (other) \u2014 Healthy 75, 531\u2605",
+   "appium/appium-mcp: added to directory (devtools) \u2014 Healthy 75, 530\u2605",
+   "googlecolab/colab-mcp: added to directory (devtools) \u2014 Stale 57, 2,248\u2605",
+   "DaxPerera/after-effects-mcp: added to directory (other) \u2014 Stale 56, 1,320\u2605",
+   "negokaz/excel-mcp-server: added to directory (files) \u2014 Stale 51, 1,054\u2605",
+   "mark3labs/mcp-filesystem-server: added to directory (files) \u2014 Stale 51, 697\u2605"
+  ]
+ },
+ {
   "checked_at": "2026-12-28T07:52:58Z",
   "counts": {
    "Healthy": 217,
@@ -1154,19 +1191,5 @@
   "packages_verified": 60,
   "api_errors": 0,
   "changes": []
- },
- {
-  "checked_at": "2026-11-06T08:02:29Z",
-  "counts": {
-   "Healthy": 82,
-   "Stale": 26,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 60,
-  "api_errors": 0,
-  "changes": [
-   "matlab/matlab-mcp-server: score 76 \u2192 77"
-  ]
  }
 ]
