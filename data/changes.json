@@ -1,5 +1,26 @@
 [
  {
+  "checked_at": "2026-12-31T07:51:12Z",
+  "counts": {
+   "Healthy": 235,
+   "Stale": 32,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 162,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "Pimzino/spec-workflow-mcp: score 77 \u2192 97",
+   "Pimzino/spec-workflow-mcp: package verified (npm:@pimzino/spec-workflow-mcp@3.1.0)",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "a-bonus/google-docs-mcp: score 86 \u2192 96",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "mukul975/cve-mcp-server: score 67 \u2192 57"
+  ]
+ },
+ {
   "checked_at": "2026-12-30T07:57:53Z",
   "counts": {
    "Healthy": 235,
@@ -1192,19 +1213,5 @@
    "SonarSource/sonarqube-mcp-server: added to directory (devtools) \u2014 Healthy 76, 680\u2605"
   ],
   "note": "Weekly growth run: 20 servers added from the official MCP Registry (updated since 2026-11-02) and GitHub search, scored with the same checks."
- },
- {
-  "checked_at": "2026-11-09T07:59:12Z",
-  "counts": {
-   "Healthy": 82,
-   "Stale": 26,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 60,
-  "api_errors": 0,
-  "changes": [
-   "blazickjp/arxiv-mcp-server: score 97 \u2192 87"
-  ]
  }
 ]
