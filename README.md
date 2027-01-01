@@ -13,8 +13,8 @@ Plain static site (no build step) ranking Model Context Protocol servers by a da
 - Newsletter via Netlify Forms (`data-netlify="true"`)
 - `refresh.py` — re-checks every server (GitHub/npm/PyPI); `gen.py` (+ `gen_seo.py`, exec'd at its end) regenerates every page
 
-## Data (check of 2026-12-31T07:51:12Z)
-273 servers: 235 Healthy, 32 Stale, 6 Archived. Sources: GitHub REST API and direct npm/PyPI lookups (162 packages verified; others marked unchecked). No data is invented.
+## Data (check of 2027-01-01T07:57:18Z)
+273 servers: 234 Healthy, 33 Stale, 6 Archived. Sources: GitHub REST API and direct npm/PyPI lookups (162 packages verified; others marked unchecked). No data is invented.
 
 ## Daily refresh
 `python3 refresh.py && python3 gen.py` re-checks every server, appends to `data/changes.json`, and regenerates all pages.
