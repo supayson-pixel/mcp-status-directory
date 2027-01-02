@@ -1,5 +1,29 @@
 [
  {
+  "checked_at": "2027-01-02T08:00:34Z",
+  "counts": {
+   "Healthy": 233,
+   "Stale": 34,
+   "Archived": 6,
+   "Broken": 0
+  },
+  "packages_verified": 162,
+  "api_errors": 0,
+  "changes": [
+   "atilaahmettaner/tradingview-mcp: GitHub redirects to atilaahmettaner/tradingmcp",
+   "Jpisnice/shadcn-ui-mcp-server: score 87 \u2192 97",
+   "clipy-recorder/clipy-mcp: GitHub redirects to clipy-recorder/screen-recorder-mcp",
+   "mozilla/firefox-devtools-mcp: GitHub redirects to mozilla/firefox-mcp",
+   "RekklesNA/ProxmoxMCP-Plus: GitHub redirects to im-xiangda-li/ProxmoxMCP-Plus",
+   "Doist/todoist-mcp: GitHub redirects to todoist/todoist-mcp",
+   "mrexodia/ida-pro-mcp: score 98 \u2192 88",
+   "tinyfish-io/agentql-mcp: score 95 \u2192 85",
+   "openai/mcpfs: Healthy \u2192 Stale (77 \u2192 67)",
+   "GongRzhe/Office-Word-MCP-Server: score 57 \u2192 52",
+   "GongRzhe/Office-PowerPoint-MCP-Server: score 57 \u2192 52"
+  ]
+ },
+ {
   "checked_at": "2027-01-01T07:57:18Z",
   "counts": {
    "Healthy": 234,
@@ -1182,21 +1206,6 @@
   "changes": [
    "MiniMax-AI/MiniMax-MCP: score 86 \u2192 96",
    "LaurieWired/GhidraMCP: Healthy \u2192 Stale (78 \u2192 68)"
-  ]
- },
- {
-  "checked_at": "2026-11-10T07:58:12Z",
-  "counts": {
-   "Healthy": 103,
-   "Stale": 25,
-   "Archived": 5,
-   "Broken": 0
-  },
-  "packages_verified": 75,
-  "api_errors": 0,
-  "changes": [
-   "homeassistant-ai/ha-mcp: score 97 \u2192 98",
-   "qdrant/mcp-server-qdrant: Stale \u2192 Healthy (66 \u2192 76)"
   ]
  }
 ]
